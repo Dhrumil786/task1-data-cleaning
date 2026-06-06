@@ -1,0 +1,1001 @@
+order_id,customer_name,age,gender,product_category,purchase_amount,discount_pct,rating,order_date,city
+1001,Customer_0,61.0,FEMALE,Beauty,675.59,6.7,5.0,28/03/2023,Ahmedabad
+1002,Customer_1,19.0,F,Home & Kitchen,11066.49,2.8,1.8,2023-10-31,Chennai
+1003,Customer_2,30.0,M,Clothing,8139.08,43.4,2.1,03-02-2023,Chennai
+1004,,57.0,FEMALE,Electronics,,14.7,3.7,30/11/2023,Mumbai
+1005,Customer_4,19.0,FEMALE,Electronics,,0.1,,2023-10-01,Hyderabad
+1006,Customer_5,,Female,Home & Kitchen,2711.24,11.2,4.7,10-11-2023,Ahmedabad
+1007,Customer_6,18.0,Female,Home & Kitchen,1998.66,17.0,,21/03/2023,Chennai
+1008,Customer_7,54.0,MALE,Books,309.65,49.5,4.2,2023-06-29,Mumbai
+1009,Customer_8,,female,Clothing,1413.07,26.2,1.5,09-29-2023,Chennai
+1010,Customer_9,34.0,Female,Beauty,2446.55,10.2,4.9,18/03/2023,Chennai
+1011,Customer_10,26.0,Female,Books,2463.5,16.7,4.9,2023-08-09,
+1012,Customer_11,28.0,MALE,Beauty,1134.01,16.5,1.7,10-09-2023,Ahmedabad
+1013,Customer_12,32.0,female,Beauty,5884.03,1.0,2.2,28/01/2023,
+1014,,41.0,F,Beauty,566.3,6.8,1.4,2023-12-27,
+1015,Customer_14,,male,Books,1587.73,34.8,2.1,03-18-2023,Mumbai
+1016,Customer_15,,F,Electronics,2548.08,6.0,4.3,13/06/2023,Hyderabad
+1017,Customer_16,47.0,M,Home & Kitchen,2588.94,11.5,2.5,2023-01-09,Mumbai
+1018,Customer_17,48.0,M,Electronics,2291.88,17.5,,06-24-2023,Mumbai
+1019,Customer_18,22.0,Female,Clothing,843.96,37.9,2.4,03/11/2023,Chennai
+1020,Customer_19,61.0,FEMALE,Books,539.7,29.1,4.9,2023-03-17,Pune
+1021,Customer_20,31.0,M,Clothing,2220.87,34.4,3.5,09-02-2023,Bangalore
+1022,Customer_21,28.0,male,Home & Kitchen,2029.1,28.4,,02/05/2023,Kolkata
+1023,Customer_22,26.0,Female,Home & Kitchen,595.33,198.6,1.7,2023-07-04,Bangalore
+1024,Customer_23,51.0,MALE,Sports,2642.5,0.1,4.9,02-01-2023,Bangalore
+1025,,29.0,M,Clothing,1414.57,46.5,4.3,07/09/2023,Mumbai
+1026,Customer_25,52.0,FEMALE,Electronics,2403.8,5.5,2.1,2023-02-26,Chennai
+1027,Customer_26,,MALE,Clothing,3832.52,20.3,1.3,11-06-2023,Ahmedabad
+1028,Customer_27,18.0,Male,Books,572.0,38.6,1.2,24/05/2023,Kolkata
+1029,Customer_28,57.0,Male,Home & Kitchen,,21.8,,2023-11-14,Bangalore
+1030,Customer_29,39.0,Male,Home & Kitchen,3220.11,47.3,3.3,03-25-2023,Delhi
+1031,Customer_30,46.0,MALE,Clothing,2081.67,23.4,4.7,25/02/2023,Delhi
+1032,Customer_31,25.0,Male,Clothing,2605.54,43.7,3.0,2023-10-06,Delhi
+1033,Customer_32,,F,Beauty,,40.5,4.4,09-30-2023,Hyderabad
+1034,Customer_33,58.0,Male,Clothing,99999.0,49.0,,15/06/2023,Chennai
+1035,,54.0,Female,Beauty,6684.3,46.3,3.8,2023-06-07,Mumbai
+1036,Customer_35,31.0,female,Books,1735.46,44.9,3.9,09-06-2023,Mumbai
+1037,Customer_36,47.0,F,Books,1540.8,36.6,1.7,05/07/2023,Chennai
+1038,,52.0,FEMALE,Electronics,1227.95,18.3,2.4,2023-03-19,Pune
+1039,,150.0,female,Clothing,,5.3,,01-22-2023,Ahmedabad
+1040,Customer_39,54.0,Female,Electronics,1900.1,34.4,,18/04/2023,Kolkata
+1041,Customer_40,22.0,FEMALE,Sports,848.73,48.9,2.4,2023-09-30,Pune
+1042,Customer_41,36.0,Female,Books,5284.42,36.3,,09-09-2023,Ahmedabad
+1043,Customer_42,31.0,male,Home & Kitchen,1950.25,46.4,5.0,15/01/2023,Hyderabad
+1044,Customer_43,43.0,FEMALE,Beauty,1997.1,40.2,2.9,2023-10-31,Chennai
+1045,Customer_44,21.0,F,Sports,1076.78,8.2,,06-09-2023,Pune
+1046,Customer_45,42.0,female,Home & Kitchen,306.78,12.5,6.5,24/07/2023,Kolkata
+1047,Customer_46,62.0,Male,Sports,264.52,17.1,4.2,2023-04-23,Hyderabad
+1048,Customer_47,59.0,Female,Electronics,1300.99,8.4,3.4,06-17-2023,Bangalore
+1049,Customer_48,42.0,Male,Electronics,376.71,29.1,4.5,19/12/2023,Bangalore
+1050,Customer_49,35.0,FEMALE,Beauty,2067.11,48.8,2.6,2023-09-10,Hyderabad
+1051,Customer_50,57.0,female,Books,4456.81,38.1,3.4,07-05-2023,Ahmedabad
+1052,Customer_51,25.0,MALE,Beauty,4489.71,21.2,3.5,13/12/2023,Chennai
+1053,Customer_52,56.0,F,Home & Kitchen,2352.01,0.2,2.7,2023-08-15,Bangalore
+1054,Customer_53,57.0,M,Sports,674.57,15.7,1.6,01-16-2023,Chennai
+1055,Customer_54,31.0,MALE,Beauty,4175.5,26.3,1.4,05/06/2023,Pune
+1056,Customer_55,49.0,FEMALE,Clothing,4544.75,16.2,1.1,2023-12-20,Bangalore
+1057,Customer_56,55.0,FEMALE,Clothing,637.94,5.6,4.5,04-21-2023,Kolkata
+1058,Customer_57,50.0,MALE,Books,2874.45,22.1,1.9,01/01/2023,Kolkata
+1059,Customer_58,40.0,M,Beauty,875.2,12.7,1.8,2023-02-10,Pune
+1060,Customer_59,32.0,FEMALE,Home & Kitchen,,45.5,3.9,02-17-2023,Kolkata
+1061,Customer_60,50.0,FEMALE,Clothing,11983.53,5.1,2.3,18/04/2023,Chennai
+1062,Customer_61,42.0,Female,Books,260.97,2.5,3.0,2023-06-10,Ahmedabad
+1063,Customer_62,34.0,male,Beauty,4753.17,0.3,1.7,06-10-2023,Chennai
+1064,Customer_63,50.0,FEMALE,Books,2149.06,16.4,4.8,25/12/2023,Ahmedabad
+1065,Customer_64,64.0,Male,Home & Kitchen,7452.38,33.0,4.4,2023-05-08,Kolkata
+1066,Customer_65,19.0,Female,Clothing,1451.01,36.5,4.5,07-29-2023,Delhi
+1067,Customer_66,31.0,male,Clothing,3959.71,22.7,2.6,31/05/2023,Hyderabad
+1068,Customer_67,,Male,Clothing,328.85,34.2,4.0,2023-09-12,Ahmedabad
+1069,Customer_68,57.0,female,Electronics,1016.78,18.0,1.6,08-06-2023,Mumbai
+1070,Customer_69,56.0,MALE,Clothing,338.74,33.4,1.0,30/01/2023,Hyderabad
+1071,Customer_70,23.0,MALE,Sports,7605.4,2.0,,2023-02-14,Kolkata
+1072,Customer_71,23.0,M,Electronics,3596.25,19.5,3.3,03-21-2023,Chennai
+1073,Customer_72,20.0,male,Beauty,4028.5,39.5,2.8,08/02/2023,Ahmedabad
+1074,Customer_73,24.0,Male,Electronics,5760.12,40.2,3.1,2023-08-28,Chennai
+1075,Customer_74,25.0,FEMALE,Electronics,377.89,35.8,1.0,02-14-2023,Hyderabad
+1076,Customer_75,59.0,Female,Electronics,1174.21,10.2,2.7,19/03/2023,Ahmedabad
+1076,Customer_76,32.0,Male,Books,,12.4,3.9,2023-12-03,Chennai
+1078,Customer_77,64.0,Female,Sports,673.45,49.8,2.8,12-15-2023,Pune
+1079,Customer_78,46.0,MALE,Home & Kitchen,721.08,5.2,3.9,15/10/2023,Bangalore
+1080,Customer_79,50.0,M,Clothing,1466.39,9.0,1.9,2023-10-07,Chennai
+1081,Customer_80,47.0,FEMALE,Electronics,825.49,6.5,,04-26-2023,Ahmedabad
+1082,Customer_81,56.0,M,Home & Kitchen,412.9,16.4,3.4,26/09/2023,Kolkata
+1083,Customer_82,44.0,Male,Books,566.62,10.5,1.8,2023-12-01,Kolkata
+1084,Customer_83,53.0,Male,Home & Kitchen,518.64,24.9,1.9,11-08-2023,Hyderabad
+1085,,46.0,Female,Electronics,7429.53,23.8,3.5,22/02/2023,Hyderabad
+1086,Customer_85,55.0,Female,Beauty,,45.1,4.3,2023-03-09,Hyderabad
+1087,Customer_86,50.0,male,Sports,7069.19,1.7,,07-01-2023,Kolkata
+1088,Customer_87,54.0,MALE,Home & Kitchen,1358.71,16.0,2.0,03/02/2023,Delhi
+1089,Customer_88,44.0,male,Electronics,852.48,29.8,4.5,2023-10-11,Ahmedabad
+1090,Customer_89,50.0,male,Electronics,3401.88,30.2,3.7,11-02-2023,Kolkata
+1091,Customer_90,,Male,Clothing,,24.0,2.8,06/09/2023,Pune
+1092,Customer_91,39.0,F,Beauty,911.59,40.8,3.0,2023-04-21,Kolkata
+1093,Customer_92,19.0,F,Clothing,729.25,3.1,1.8,04-04-2023,
+1094,,27.0,F,Beauty,477.79,40.8,8.4,28/06/2023,Kolkata
+1095,Customer_94,22.0,F,Sports,792.67,24.7,,2023-02-16,Kolkata
+1096,Customer_95,,male,Clothing,1078.0,6.7,5.0,10-09-2023,Delhi
+1097,Customer_96,50.0,Male,Sports,2441.68,130.4,,06/12/2023,Pune
+1098,,,F,Books,329.22,32.5,,2023-12-28,Delhi
+1099,,30.0,FEMALE,Books,672.73,8.2,3.3,04-02-2023,Pune
+1100,Customer_99,48.0,M,Beauty,3511.21,1.7,,31/07/2023,Delhi
+1101,Customer_100,64.0,female,Beauty,517.81,7.1,4.2,2023-03-16,Delhi
+1101,Customer_101,53.0,M,Clothing,,30.4,6.7,07-21-2023,Pune
+1103,,62.0,Male,Books,4199.91,9.0,3.9,24/10/2023,Delhi
+1104,Customer_103,41.0,Male,Home & Kitchen,,11.3,3.3,2023-11-04,Kolkata
+1105,Customer_104,32.0,female,Home & Kitchen,372.72,1.3,3.0,07-30-2023,Pune
+1106,Customer_105,46.0,Female,Home & Kitchen,1525.38,36.1,1.8,04/12/2023,Delhi
+1107,Customer_106,25.0,Female,Books,920.27,40.5,2.9,2023-05-14,Kolkata
+1108,Customer_107,22.0,FEMALE,Home & Kitchen,1857.51,39.8,,11-26-2023,Kolkata
+1109,Customer_108,46.0,Female,Sports,3457.29,6.4,4.7,07/03/2023,Hyderabad
+1110,Customer_109,150.0,male,Electronics,495.03,45.2,2.3,2023-10-07,Mumbai
+1111,Customer_110,21.0,Female,Beauty,1938.33,33.6,4.8,01-28-2023,Pune
+1112,Customer_111,29.0,MALE,Clothing,1608.45,44.9,3.1,27/04/2023,Delhi
+1113,Customer_112,62.0,male,Sports,511.15,22.4,3.5,2023-11-13,Hyderabad
+1114,Customer_113,19.0,male,Home & Kitchen,2156.32,21.8,3.2,11-21-2023,Mumbai
+1115,Customer_114,,FEMALE,Electronics,839.42,39.2,1.5,24/04/2023,Ahmedabad
+1116,,48.0,Female,Clothing,1538.21,4.7,,2023-03-16,Ahmedabad
+1117,Customer_116,53.0,Female,Sports,371.71,26.0,1.4,07-21-2023,Delhi
+1118,Customer_117,53.0,FEMALE,Clothing,1430.83,41.8,3.5,28/02/2023,Ahmedabad
+1119,Customer_118,43.0,female,Beauty,931.9,41.5,2.8,2023-01-15,Mumbai
+1120,Customer_119,60.0,F,Books,3656.23,47.8,,08-19-2023,Pune
+1121,,44.0,FEMALE,Home & Kitchen,317.33,34.9,,15/04/2023,Kolkata
+1122,Customer_121,22.0,female,Sports,1284.66,10.4,1.7,2023-06-14,Kolkata
+1123,Customer_122,37.0,male,Sports,1426.57,1.0,2.6,07-18-2023,Mumbai
+1124,,28.0,female,Electronics,2782.01,24.0,4.7,20/12/2023,Ahmedabad
+1125,Customer_124,27.0,male,Electronics,1907.98,25.7,3.8,2023-02-04,Kolkata
+1126,Customer_125,57.0,Male,Electronics,2400.5,12.0,2.7,06-11-2023,Ahmedabad
+1127,Customer_126,,male,Clothing,3201.61,6.2,3.1,02/09/2023,Bangalore
+1128,Customer_127,23.0,male,Home & Kitchen,4163.95,29.3,1.3,2023-10-14,Chennai
+1129,Customer_128,25.0,female,Clothing,953.39,38.2,,01-19-2023,Kolkata
+1130,Customer_129,40.0,F,Home & Kitchen,1744.48,49.7,3.7,07/10/2023,Bangalore
+1131,Customer_130,64.0,Male,Sports,3866.51,37.9,2.1,2023-12-06,Pune
+1132,Customer_131,43.0,M,Clothing,9303.47,39.7,3.3,12-14-2023,Pune
+1133,Customer_132,63.0,M,Clothing,,30.8,1.4,01/07/2023,Mumbai
+1134,Customer_133,60.0,F,Clothing,1128.73,49.3,4.9,2023-05-27,Kolkata
+1135,Customer_134,29.0,M,Books,634.24,32.0,1.7,06-25-2023,Ahmedabad
+1136,Customer_135,43.0,Male,Beauty,,43.0,3.6,12/06/2023,Kolkata
+1136,Customer_136,30.0,Female,Home & Kitchen,2906.81,47.3,,2023-06-24,Ahmedabad
+1138,Customer_137,57.0,Male,Home & Kitchen,1556.79,46.5,3.9,02-16-2023,Ahmedabad
+1139,Customer_138,35.0,female,Clothing,1520.12,19.1,4.1,13/09/2023,Kolkata
+1140,Customer_139,42.0,FEMALE,Books,3843.16,3.9,,2023-06-23,
+1141,Customer_140,50.0,MALE,Clothing,,8.6,3.5,04-13-2023,Hyderabad
+1142,Customer_141,,male,Home & Kitchen,99999.0,3.0,4.6,01/05/2023,Delhi
+1143,Customer_142,-5.0,male,Beauty,1244.46,5.3,1.3,2023-12-16,Chennai
+1144,Customer_143,60.0,FEMALE,Beauty,995.69,9.2,2.3,05-25-2023,Kolkata
+1145,Customer_144,29.0,female,Sports,1410.24,17.1,2.0,11/02/2023,Delhi
+1146,Customer_145,61.0,female,Books,3074.73,27.2,5.0,2023-01-29,Hyderabad
+1147,Customer_146,53.0,MALE,Beauty,469.35,35.6,2.6,09-30-2023,Ahmedabad
+1148,Customer_147,21.0,MALE,Books,637.36,10.5,3.9,14/01/2023,Ahmedabad
+1149,Customer_148,22.0,male,Clothing,6250.11,33.6,3.7,2023-11-02,Pune
+1150,,54.0,MALE,Sports,585.94,35.2,1.8,11-09-2023,Chennai
+1151,Customer_150,25.0,MALE,Home & Kitchen,1877.4,138.0,,08/07/2023,Bangalore
+1152,Customer_151,59.0,MALE,Beauty,1931.74,45.2,2.1,2023-12-26,Pune
+1153,Customer_152,45.0,FEMALE,Beauty,1545.22,5.5,2.6,10-22-2023,Pune
+1154,Customer_153,48.0,F,Electronics,2269.84,8.9,1.9,02/07/2023,
+1155,Customer_154,26.0,Female,Home & Kitchen,722.28,21.4,1.1,2023-12-18,Mumbai
+1156,Customer_155,46.0,MALE,Beauty,1808.88,6.3,4.5,02-05-2023,Hyderabad
+1157,Customer_156,31.0,Female,Beauty,1130.98,28.3,4.9,06/02/2023,Mumbai
+1158,Customer_157,57.0,Female,Home & Kitchen,2367.45,19.9,2.4,2023-01-14,Mumbai
+1159,Customer_158,58.0,female,Sports,,14.2,2.4,05-03-2023,Delhi
+1160,Customer_159,39.0,MALE,Books,,8.5,1.0,24/03/2023,Pune
+1161,Customer_160,28.0,male,Home & Kitchen,609.8,16.8,3.7,2023-06-08,Ahmedabad
+1162,Customer_161,40.0,F,Books,853.24,30.4,,11-25-2023,Hyderabad
+1163,Customer_162,18.0,male,Sports,,28.8,1.6,12/04/2023,Mumbai
+1164,Customer_163,63.0,MALE,Sports,603.84,8.2,1.6,2023-12-03,Ahmedabad
+1165,Customer_164,54.0,male,Clothing,3694.08,6.2,4.2,03-24-2023,Ahmedabad
+1166,Customer_165,,MALE,Electronics,872.93,1.3,3.5,13/02/2023,Ahmedabad
+1167,Customer_166,43.0,F,Sports,,0.6,1.2,2023-03-09,Bangalore
+1168,,,Male,Sports,7208.22,44.0,3.5,02-17-2023,Chennai
+1169,Customer_168,53.0,F,Books,1893.81,2.3,2.2,26/02/2023,Ahmedabad
+1170,Customer_169,40.0,FEMALE,Sports,508.64,36.6,2.5,2023-03-16,Kolkata
+1171,Customer_170,18.0,Male,Home & Kitchen,1138.56,43.6,,01-22-2023,Hyderabad
+1172,Customer_171,57.0,M,Clothing,99999.0,4.9,4.2,12/05/2023,Delhi
+1173,Customer_172,32.0,Male,Clothing,1115.8,21.8,2.6,2023-10-29,Hyderabad
+1174,Customer_173,38.0,Female,Home & Kitchen,382.08,48.1,,09-24-2023,Pune
+1174,Customer_174,64.0,FEMALE,Beauty,,41.7,2.6,14/10/2023,Delhi
+1176,Customer_175,26.0,Female,Sports,3930.22,24.5,4.1,2023-04-30,
+1177,Customer_176,,FEMALE,Electronics,3378.55,38.1,2.9,09-03-2023,Ahmedabad
+1178,Customer_177,27.0,F,Sports,,41.7,4.6,25/02/2023,Bangalore
+1179,Customer_178,,Female,Clothing,2434.15,17.4,4.6,2023-02-07,Mumbai
+1180,Customer_179,58.0,Female,Electronics,698.22,44.6,1.3,09-02-2023,Hyderabad
+1181,,52.0,M,Beauty,692.33,23.5,4.7,21/01/2023,Delhi
+1182,Customer_181,42.0,Female,Books,4344.09,26.4,4.3,2023-04-20,Ahmedabad
+1183,Customer_182,43.0,female,Books,774.48,50.0,4.2,04-04-2023,Chennai
+1184,Customer_183,28.0,female,Sports,811.01,42.2,1.8,16/05/2023,Mumbai
+1185,Customer_184,55.0,female,Sports,201.31,18.1,4.2,2023-08-19,Kolkata
+1186,Customer_185,19.0,Male,Electronics,4290.76,0.5,4.4,01-08-2023,Chennai
+1187,Customer_186,24.0,F,Electronics,3346.16,31.3,2.2,24/11/2023,Bangalore
+1188,Customer_187,35.0,F,Beauty,2174.12,35.2,4.8,2023-10-17,
+1189,Customer_188,44.0,male,Sports,2974.72,32.5,1.2,09-08-2023,Mumbai
+1190,Customer_189,51.0,M,Clothing,,48.4,,27/12/2023,Kolkata
+1191,Customer_190,44.0,female,Books,1426.17,43.1,3.2,2023-03-28,Ahmedabad
+1192,Customer_191,34.0,female,Beauty,1065.32,22.4,3.3,07-23-2023,Mumbai
+1193,Customer_192,60.0,Female,Electronics,396.94,3.1,3.6,07/08/2023,Delhi
+1194,Customer_193,,female,Clothing,1531.57,23.8,1.1,2023-08-29,
+1195,Customer_194,41.0,Female,Sports,5270.03,34.5,,11-16-2023,Chennai
+1196,Customer_195,42.0,Female,Home & Kitchen,,30.4,1.2,15/09/2023,Delhi
+1197,Customer_196,,male,Electronics,889.1,26.9,,2023-04-19,Mumbai
+1198,Customer_197,23.0,Male,Beauty,665.23,23.4,8.4,09-13-2023,Chennai
+1199,Customer_198,,Female,Home & Kitchen,744.0,14.7,3.3,09/10/2023,Chennai
+1200,Customer_199,50.0,Female,Clothing,4981.4,13.9,4.7,2023-08-08,Hyderabad
+1201,Customer_200,46.0,F,Books,1462.48,25.0,3.7,03-24-2023,Chennai
+1202,Customer_201,60.0,male,Clothing,1455.84,8.0,4.3,17/04/2023,Kolkata
+1203,Customer_202,39.0,Female,Books,3059.04,17.0,1.1,2023-03-10,Pune
+1204,Customer_203,43.0,M,Clothing,535.64,16.2,3.2,04-07-2023,Bangalore
+1205,Customer_204,45.0,Male,Electronics,1535.99,29.4,2.8,31/07/2023,Mumbai
+1206,Customer_205,38.0,FEMALE,Electronics,1324.19,3.3,3.0,2023-10-13,Kolkata
+1207,Customer_206,,M,Beauty,2017.19,41.5,1.3,08-25-2023,Mumbai
+1208,Customer_207,34.0,female,Home & Kitchen,15647.06,28.1,3.7,08/01/2023,Mumbai
+1209,,37.0,Male,Clothing,3134.57,33.5,3.0,2023-10-21,Chennai
+1210,Customer_209,,female,Clothing,1214.55,35.2,4.1,07-08-2023,Chennai
+1210,Customer_210,37.0,F,Home & Kitchen,3715.33,14.6,2.9,22/03/2023,Mumbai
+1212,Customer_211,39.0,MALE,Sports,574.37,23.5,,2023-04-18,Pune
+1213,Customer_212,45.0,MALE,Beauty,,47.8,3.6,11-17-2023,Delhi
+1214,Customer_213,57.0,MALE,Clothing,657.44,38.3,1.7,08/03/2023,Delhi
+1215,Customer_214,,Female,Beauty,1032.28,48.5,4.5,2023-06-23,Bangalore
+1216,Customer_215,18.0,male,Clothing,1629.07,37.3,3.5,12-12-2023,Hyderabad
+1217,Customer_216,49.0,M,Clothing,2109.69,8.8,1.6,17/12/2023,Ahmedabad
+1218,Customer_217,30.0,female,Sports,,3.2,4.8,2023-11-24,Kolkata
+1219,Customer_218,47.0,Female,Electronics,1626.1,28.9,3.1,02-12-2023,Bangalore
+1220,Customer_219,40.0,MALE,Beauty,,17.9,1.3,06/07/2023,Ahmedabad
+1221,Customer_220,36.0,M,Home & Kitchen,303.1,13.8,3.5,2023-10-29,Mumbai
+1222,Customer_221,49.0,M,Beauty,271.07,151.4,2.0,07-19-2023,Kolkata
+1223,Customer_222,47.0,F,Sports,1802.18,18.3,4.2,08/02/2023,Mumbai
+1224,Customer_223,46.0,F,Books,1353.14,15.9,4.3,2023-08-08,Mumbai
+1225,Customer_224,,MALE,Books,3854.94,42.5,4.9,11-03-2023,Hyderabad
+1226,Customer_225,46.0,female,Sports,550.33,42.3,3.0,04/01/2023,Chennai
+1227,Customer_226,47.0,MALE,Sports,,17.8,,2023-05-01,Hyderabad
+1228,Customer_227,33.0,MALE,Electronics,1392.18,41.6,4.0,12-02-2023,Bangalore
+1229,Customer_228,57.0,Female,Beauty,742.25,42.5,1.5,18/03/2023,Chennai
+1230,Customer_229,36.0,male,Beauty,301.77,21.2,3.2,2023-06-28,Chennai
+1231,Customer_230,35.0,MALE,Books,2779.05,3.3,3.2,05-13-2023,Bangalore
+1232,,18.0,female,Home & Kitchen,436.65,0.1,,07/11/2023,Chennai
+1233,Customer_232,31.0,M,Beauty,2074.62,26.2,2.7,2023-08-17,Kolkata
+1234,Customer_233,64.0,M,Clothing,,17.2,4.4,10-03-2023,Delhi
+1235,Customer_234,19.0,FEMALE,Clothing,581.1,49.9,4.4,01/06/2023,Bangalore
+1235,Customer_235,45.0,Male,Electronics,1155.27,38.6,1.4,2023-06-13,Ahmedabad
+1237,Customer_236,150.0,MALE,Electronics,3433.39,38.1,1.4,10-17-2023,Bangalore
+1238,,55.0,FEMALE,Books,,47.8,2.1,19/04/2023,Delhi
+1239,,21.0,FEMALE,Home & Kitchen,2978.76,44.4,4.5,2023-05-06,Hyderabad
+1240,Customer_239,,Female,Home & Kitchen,,15.9,1.5,08-28-2023,Hyderabad
+1241,Customer_240,25.0,Male,Sports,3163.6,8.3,3.9,06/11/2023,Hyderabad
+1242,Customer_241,46.0,F,Electronics,,37.3,1.4,2023-12-11,Chennai
+1243,Customer_242,56.0,male,Beauty,2462.64,18.9,,05-26-2023,Delhi
+1244,Customer_243,20.0,female,Clothing,1868.42,23.7,2.4,09/09/2023,Kolkata
+1245,Customer_244,49.0,MALE,Beauty,5494.23,31.5,4.2,2023-07-02,Bangalore
+1246,Customer_245,27.0,M,Clothing,1179.83,45.4,1.9,11-05-2023,Bangalore
+1247,Customer_246,27.0,Female,Books,336.91,21.0,,02/11/2023,Bangalore
+1248,Customer_247,36.0,M,Clothing,238.68,39.2,,2023-03-13,Chennai
+1249,Customer_248,,MALE,Beauty,3707.29,13.4,3.9,08-07-2023,Chennai
+1250,Customer_249,51.0,F,Beauty,1687.77,34.9,4.5,26/07/2023,Pune
+1251,Customer_250,50.0,Male,Home & Kitchen,3185.48,159.9,,2023-06-22,Kolkata
+1252,Customer_251,40.0,MALE,Home & Kitchen,734.26,43.6,,05-21-2023,Hyderabad
+1253,Customer_252,45.0,Male,Electronics,1046.5,1.5,3.4,29/09/2023,Ahmedabad
+1254,Customer_253,49.0,female,Beauty,,35.6,,2023-08-02,Pune
+1255,Customer_254,24.0,Female,Books,,2.3,2.7,09-26-2023,Pune
+1256,Customer_255,46.0,F,Clothing,2404.45,13.3,1.6,20/01/2023,Chennai
+1257,Customer_256,25.0,Female,Electronics,5612.26,24.9,3.8,2023-03-07,Hyderabad
+1258,Customer_257,18.0,female,Sports,,21.0,4.0,10-30-2023,Hyderabad
+1259,Customer_258,20.0,F,Sports,2090.74,9.6,,27/05/2023,Bangalore
+1260,Customer_259,41.0,FEMALE,Clothing,2469.52,16.7,3.0,2023-06-14,Chennai
+1261,Customer_260,40.0,F,Clothing,964.13,127.2,4.3,11-06-2023,Hyderabad
+1262,,25.0,Male,Clothing,3969.19,33.5,4.7,06/01/2023,Ahmedabad
+1263,Customer_262,64.0,Male,Home & Kitchen,,3.6,3.1,2023-01-14,Pune
+1264,Customer_263,54.0,Male,Clothing,4523.13,37.4,4.8,05-12-2023,
+1265,Customer_264,20.0,M,Sports,2886.98,2.7,3.1,08/12/2023,Delhi
+1266,Customer_265,50.0,FEMALE,Clothing,849.98,27.1,2.6,2023-08-31,Chennai
+1267,Customer_266,45.0,male,Beauty,861.5,13.0,4.4,08-19-2023,Bangalore
+1268,Customer_267,64.0,MALE,Books,6813.25,29.4,3.0,16/08/2023,Bangalore
+1269,,25.0,Male,Sports,220.68,13.1,2.9,2023-06-11,Hyderabad
+1270,Customer_269,51.0,male,Books,2717.91,49.2,3.0,10-10-2023,Ahmedabad
+1271,Customer_270,52.0,male,Sports,2650.03,15.5,4.4,20/09/2023,Kolkata
+1272,Customer_271,,Female,Electronics,2149.37,12.1,4.3,2023-05-11,Chennai
+1273,Customer_272,41.0,female,Beauty,9432.23,13.9,2.6,08-13-2023,Kolkata
+1274,,31.0,M,Sports,947.58,44.8,2.3,15/09/2023,Delhi
+1275,Customer_274,49.0,male,Beauty,1030.95,31.8,3.0,2023-08-22,Pune
+1276,Customer_275,63.0,MALE,Sports,364.46,36.5,3.3,12-02-2023,Hyderabad
+1277,Customer_276,60.0,M,Books,1369.66,45.9,2.0,12/11/2023,Pune
+1278,Customer_277,33.0,Female,Books,805.05,45.6,4.2,2023-01-24,Kolkata
+1279,Customer_278,21.0,Male,Sports,1041.32,36.9,2.9,09-28-2023,Hyderabad
+1280,Customer_279,54.0,F,Sports,,9.9,2.3,05/04/2023,Mumbai
+1280,Customer_280,,male,Home & Kitchen,5681.7,42.2,1.4,2023-05-22,Pune
+1282,Customer_281,31.0,female,Beauty,610.93,10.2,2.0,07-01-2023,Chennai
+1283,Customer_282,48.0,F,Beauty,1132.05,37.1,4.8,25/07/2023,Pune
+1284,,35.0,Female,Beauty,5479.77,34.3,,2023-03-22,Pune
+1285,Customer_284,24.0,M,Beauty,327.6,37.9,1.7,10-01-2023,Hyderabad
+1286,Customer_285,27.0,MALE,Electronics,393.82,26.6,2.8,03/10/2023,Delhi
+1287,Customer_286,24.0,FEMALE,Electronics,555.36,31.9,2.2,2023-07-27,Kolkata
+1288,Customer_287,50.0,Male,Clothing,2008.79,47.7,1.1,10-23-2023,Mumbai
+1289,Customer_288,40.0,M,Sports,526.15,5.1,2.3,08/02/2023,Pune
+1290,Customer_289,38.0,female,Sports,7088.82,15.4,3.2,2023-10-15,Ahmedabad
+1291,,36.0,male,Sports,1383.76,30.6,3.2,05-04-2023,Kolkata
+1292,,36.0,female,Sports,1592.38,48.2,2.4,30/12/2023,Ahmedabad
+1293,Customer_292,53.0,M,Beauty,766.47,4.8,2.8,2023-10-10,Kolkata
+1294,Customer_293,46.0,M,Beauty,1473.38,1.1,4.9,06-29-2023,Ahmedabad
+1295,Customer_294,35.0,F,Electronics,2368.91,2.8,8.7,07/04/2023,Delhi
+1296,Customer_295,,female,Books,2982.03,2.6,2.0,2023-07-10,Bangalore
+1297,Customer_296,18.0,female,Home & Kitchen,3003.78,45.4,2.0,03-15-2023,Mumbai
+1298,Customer_297,64.0,female,Beauty,1924.98,36.1,,30/09/2023,Mumbai
+1299,,22.0,Male,Beauty,,33.9,4.0,2023-02-18,Ahmedabad
+1300,Customer_299,37.0,MALE,Beauty,,125.1,1.8,12-03-2023,Ahmedabad
+1301,Customer_300,28.0,M,Books,,39.1,,29/07/2023,Ahmedabad
+1302,,59.0,Female,Books,314.42,7.8,,2023-04-26,Kolkata
+1303,Customer_302,19.0,Male,Electronics,213.8,19.6,2.7,01-23-2023,Hyderabad
+1304,Customer_303,20.0,Male,Beauty,677.65,24.5,,08/04/2023,
+1305,,40.0,Male,Home & Kitchen,2378.45,5.5,2.4,2023-11-24,Bangalore
+1306,Customer_305,29.0,F,Sports,1259.33,21.0,3.3,11-09-2023,Ahmedabad
+1307,Customer_306,,FEMALE,Beauty,1229.69,15.8,1.8,09/07/2023,Hyderabad
+1308,Customer_307,22.0,MALE,Electronics,4518.47,1.8,4.0,2023-07-01,Chennai
+1309,Customer_308,,MALE,Electronics,4718.34,6.8,1.2,05-28-2023,Delhi
+1310,Customer_309,55.0,Female,Home & Kitchen,4997.65,38.2,4.4,08/12/2023,Delhi
+1311,Customer_310,47.0,FEMALE,Clothing,,0.9,1.8,2023-01-23,
+1312,Customer_311,26.0,female,Electronics,2549.19,46.7,4.5,04-15-2023,Kolkata
+1313,Customer_312,51.0,F,Books,833.9,4.3,2.4,12/06/2023,Delhi
+1314,,61.0,M,Books,622.95,40.0,3.9,2023-03-08,
+1315,Customer_314,52.0,FEMALE,Sports,608.23,44.9,2.3,10-17-2023,Delhi
+1316,Customer_315,39.0,male,Electronics,1037.43,47.1,,16/10/2023,Pune
+1317,,,F,Sports,1324.09,43.4,1.5,2023-02-15,Chennai
+1318,Customer_317,41.0,male,Electronics,3755.11,14.4,,03-22-2023,Ahmedabad
+1319,Customer_318,34.0,M,Home & Kitchen,455.42,16.7,3.0,27/05/2023,Bangalore
+1319,Customer_319,27.0,Female,Beauty,2855.49,21.3,1.3,2023-08-10,Mumbai
+1321,Customer_320,47.0,MALE,Electronics,1716.25,7.0,1.8,12-09-2023,Hyderabad
+1322,Customer_321,63.0,male,Clothing,879.2,1.1,4.8,15/01/2023,Hyderabad
+1323,Customer_322,40.0,Male,Books,1557.78,43.5,4.9,2023-05-01,Pune
+1324,Customer_323,49.0,F,Home & Kitchen,913.18,27.7,2.5,03-19-2023,
+1325,,,FEMALE,Beauty,2013.09,30.4,4.7,18/11/2023,Chennai
+1326,Customer_325,34.0,FEMALE,Beauty,1337.77,46.3,3.2,2023-10-22,Kolkata
+1327,Customer_326,31.0,male,Books,559.22,33.3,2.1,08-29-2023,Mumbai
+1328,Customer_327,26.0,M,Beauty,447.92,34.5,3.8,18/01/2023,Ahmedabad
+1329,Customer_328,57.0,MALE,Sports,1782.38,39.3,3.6,2023-09-13,Bangalore
+1330,Customer_329,19.0,Male,Home & Kitchen,4854.02,5.8,5.0,10-04-2023,Hyderabad
+1331,Customer_330,150.0,FEMALE,Clothing,1043.06,18.0,2.1,27/01/2023,Pune
+1332,Customer_331,,male,Books,2841.01,48.4,3.7,2023-01-02,Chennai
+1333,Customer_332,56.0,MALE,Electronics,,46.1,1.2,12-19-2023,
+1334,Customer_333,26.0,M,Electronics,5563.45,44.2,1.5,22/10/2023,Hyderabad
+1335,Customer_334,39.0,Female,Electronics,3640.53,22.6,1.0,2023-11-08,Pune
+1336,Customer_335,60.0,M,Home & Kitchen,1872.21,42.9,,12-29-2023,Delhi
+1337,Customer_336,63.0,Female,Clothing,2340.23,2.4,4.2,27/08/2023,Ahmedabad
+1338,Customer_337,21.0,FEMALE,Beauty,4773.16,7.4,4.1,2023-01-13,Hyderabad
+1339,Customer_338,43.0,MALE,Clothing,1220.05,20.7,3.0,07-03-2023,Bangalore
+1340,Customer_339,46.0,MALE,Clothing,991.41,24.2,,13/07/2023,Ahmedabad
+1341,Customer_340,62.0,Male,Books,221.74,13.2,,2023-02-25,Pune
+1342,Customer_341,51.0,M,Home & Kitchen,3703.74,17.8,,08-18-2023,Bangalore
+1343,Customer_342,40.0,female,Electronics,3428.71,8.1,2.5,28/01/2023,Hyderabad
+1344,,54.0,FEMALE,Books,420.64,24.5,4.0,2023-11-16,Delhi
+1345,Customer_344,28.0,F,Beauty,1920.09,39.7,3.2,03-12-2023,Bangalore
+1346,Customer_345,,female,Clothing,,33.1,1.3,29/07/2023,Chennai
+1347,Customer_346,35.0,FEMALE,Electronics,452.74,5.4,1.1,2023-07-03,Pune
+1348,Customer_347,38.0,female,Home & Kitchen,8081.69,24.4,1.4,12-22-2023,Hyderabad
+1349,Customer_348,59.0,female,Sports,683.37,34.9,2.6,10/02/2023,Delhi
+1350,Customer_349,-5.0,F,Clothing,339.2,26.5,4.7,2023-09-17,Chennai
+1351,Customer_350,58.0,female,Clothing,,19.6,3.5,12-10-2023,Hyderabad
+1352,Customer_351,55.0,Female,Clothing,2885.45,31.1,4.2,25/03/2023,
+1353,Customer_352,51.0,M,Clothing,,48.4,2.9,2023-02-15,Kolkata
+1354,Customer_353,34.0,MALE,Electronics,2350.09,4.7,2.4,06-08-2023,
+1355,Customer_354,54.0,Male,Home & Kitchen,1719.82,19.5,1.4,10/12/2023,Chennai
+1356,Customer_355,42.0,female,Books,417.99,20.3,4.5,2023-01-07,Bangalore
+1357,Customer_356,,MALE,Electronics,578.75,28.8,4.1,11-29-2023,Hyderabad
+1358,Customer_357,29.0,female,Home & Kitchen,1878.54,7.6,1.7,16/05/2023,Hyderabad
+1359,Customer_358,40.0,FEMALE,Books,,8.8,3.0,2023-07-02,Bangalore
+1360,Customer_359,59.0,Male,Clothing,5771.45,14.3,2.9,07-16-2023,
+1361,Customer_360,39.0,FEMALE,Home & Kitchen,3615.65,47.8,3.5,21/06/2023,Mumbai
+1362,Customer_361,38.0,Male,Clothing,8416.95,36.7,4.8,2023-12-15,Chennai
+1363,Customer_362,,female,Home & Kitchen,801.32,33.1,3.3,10-03-2023,
+1364,Customer_363,48.0,Female,Beauty,7194.78,40.8,3.2,19/03/2023,Ahmedabad
+1365,,23.0,MALE,Sports,,6.4,1.2,2023-06-27,Hyderabad
+1366,Customer_365,44.0,Male,Clothing,1053.95,43.0,1.3,01-27-2023,Ahmedabad
+1367,,57.0,M,Clothing,303.32,29.7,1.7,30/04/2023,Chennai
+1368,Customer_367,51.0,MALE,Clothing,308.42,16.8,1.1,2023-10-08,Kolkata
+1369,Customer_368,,M,Beauty,2555.38,40.8,4.0,11-04-2023,Chennai
+1370,Customer_369,,MALE,Electronics,1424.72,40.1,3.9,15/07/2023,Ahmedabad
+1371,Customer_370,24.0,Female,Books,,42.3,1.5,2023-10-04,Ahmedabad
+1371,Customer_371,27.0,FEMALE,Clothing,2103.68,5.8,4.3,01-18-2023,Mumbai
+1373,,62.0,F,Clothing,,48.5,1.6,22/10/2023,Hyderabad
+1374,Customer_373,34.0,FEMALE,Electronics,,48.0,2.2,2023-09-28,Delhi
+1375,Customer_374,43.0,male,Electronics,1090.1,17.9,2.0,02-22-2023,Mumbai
+1376,Customer_375,38.0,Female,Sports,3669.46,3.3,2.5,21/10/2023,Mumbai
+1377,Customer_376,,female,Home & Kitchen,3637.35,8.4,2.0,2023-02-21,Delhi
+1378,Customer_377,63.0,male,Clothing,1497.69,49.6,3.0,08-04-2023,Delhi
+1379,Customer_378,19.0,female,Home & Kitchen,1064.09,28.2,2.6,13/03/2023,Kolkata
+1380,Customer_379,60.0,M,Electronics,,17.8,4.9,2023-01-28,Kolkata
+1381,Customer_380,18.0,Male,Electronics,3476.85,14.4,1.2,09-09-2023,Mumbai
+1382,Customer_381,53.0,MALE,Sports,995.53,12.8,1.6,04/02/2023,Chennai
+1383,Customer_382,43.0,female,Books,669.06,33.2,,2023-07-20,Bangalore
+1384,Customer_383,46.0,M,Beauty,376.98,21.0,3.5,09-06-2023,Bangalore
+1385,Customer_384,38.0,Female,Beauty,1457.32,48.3,1.2,09/04/2023,Mumbai
+1386,Customer_385,28.0,female,Beauty,1516.07,34.2,4.3,2023-11-04,Chennai
+1387,Customer_386,57.0,FEMALE,Electronics,3876.55,39.6,3.0,05-20-2023,Delhi
+1388,,28.0,M,Clothing,700.1,14.6,3.1,24/03/2023,Pune
+1389,Customer_388,53.0,Male,Sports,1159.27,4.0,3.2,2023-02-17,Mumbai
+1390,Customer_389,56.0,MALE,Books,3504.75,24.4,1.7,10-05-2023,Hyderabad
+1391,Customer_390,57.0,female,Beauty,3670.27,15.7,,05/09/2023,Chennai
+1392,Customer_391,52.0,F,Sports,1171.0,10.1,2.3,2023-06-26,Hyderabad
+1393,Customer_392,51.0,M,Electronics,1429.13,47.6,3.4,02-21-2023,Hyderabad
+1394,Customer_393,64.0,female,Beauty,922.76,22.2,,20/03/2023,Mumbai
+1395,Customer_394,41.0,Male,Books,5592.88,8.7,1.5,2023-11-18,Chennai
+1396,Customer_395,39.0,MALE,Home & Kitchen,452.59,9.9,4.9,03-05-2023,Hyderabad
+1397,Customer_396,22.0,female,Books,5628.62,14.0,,08/01/2023,Kolkata
+1398,Customer_397,50.0,female,Clothing,2503.18,50.0,4.2,2023-08-02,Ahmedabad
+1399,Customer_398,53.0,MALE,Beauty,,13.4,4.2,01-25-2023,Kolkata
+1400,Customer_399,64.0,F,Beauty,,16.4,2.2,13/09/2023,Chennai
+1401,,37.0,M,Home & Kitchen,1490.99,33.0,1.5,2023-08-31,Bangalore
+1402,Customer_401,,male,Home & Kitchen,1247.65,14.7,1.6,07-17-2023,Ahmedabad
+1403,,52.0,FEMALE,Beauty,551.61,10.8,3.8,04/04/2023,Pune
+1404,Customer_403,,MALE,Clothing,,7.9,,2023-07-26,Hyderabad
+1405,Customer_404,34.0,female,Home & Kitchen,,15.6,4.1,01-15-2023,Hyderabad
+1406,Customer_405,62.0,male,Electronics,,5.3,4.7,27/06/2023,Chennai
+1407,Customer_406,60.0,Female,Beauty,,0.9,3.8,2023-03-16,Kolkata
+1408,,51.0,female,Books,341.81,40.2,1.6,04-14-2023,Pune
+1409,Customer_408,26.0,male,Books,1281.43,6.9,2.0,21/10/2023,Bangalore
+1410,Customer_409,43.0,Female,Clothing,447.41,38.8,4.4,2023-06-17,Hyderabad
+1411,Customer_410,,F,Electronics,2097.61,39.9,1.8,04-25-2023,Mumbai
+1411,Customer_411,26.0,M,Home & Kitchen,5776.86,26.9,1.3,08/02/2023,Kolkata
+1413,Customer_412,26.0,female,Beauty,2368.1,15.5,3.8,2023-12-30,Chennai
+1414,,57.0,M,Books,,7.3,2.6,09-30-2023,Chennai
+1415,Customer_414,,Female,Books,1075.98,36.8,4.7,15/05/2023,Kolkata
+1416,Customer_415,18.0,M,Books,,30.1,3.6,2023-08-20,Hyderabad
+1417,Customer_416,42.0,M,Books,1232.37,32.8,1.4,02-08-2023,Bangalore
+1418,Customer_417,60.0,MALE,Sports,3787.25,0.4,4.8,18/10/2023,Hyderabad
+1419,Customer_418,57.0,Male,Clothing,3571.25,46.4,2.0,2023-11-03,Kolkata
+1420,Customer_419,59.0,Female,Home & Kitchen,,3.3,2.3,02-16-2023,Ahmedabad
+1421,Customer_420,42.0,M,Beauty,1135.08,170.5,2.6,05/02/2023,Delhi
+1422,Customer_421,56.0,FEMALE,Beauty,789.65,20.1,1.2,2023-11-16,Hyderabad
+1423,Customer_422,52.0,male,Beauty,423.82,0.1,3.0,04-05-2023,Pune
+1424,Customer_423,20.0,Female,Home & Kitchen,1076.69,24.9,1.5,27/12/2023,Ahmedabad
+1425,Customer_424,54.0,Male,Clothing,1266.05,37.6,2.6,2023-01-13,Kolkata
+1426,Customer_425,,female,Electronics,2452.93,41.2,2.4,05-26-2023,Ahmedabad
+1427,Customer_426,61.0,F,Clothing,2346.82,44.0,4.1,06/03/2023,Pune
+1428,,47.0,M,Books,345.37,24.4,4.2,2023-08-16,Ahmedabad
+1429,Customer_428,55.0,male,Books,1205.91,31.5,7.9,08-30-2023,Ahmedabad
+1430,Customer_429,,Male,Clothing,601.25,4.0,2.5,08/01/2023,Kolkata
+1431,Customer_430,29.0,Female,Clothing,541.13,24.4,2.5,2023-10-31,Delhi
+1432,,36.0,F,Home & Kitchen,3712.42,7.7,1.6,12-07-2023,Pune
+1433,Customer_432,54.0,F,Home & Kitchen,285.64,18.5,4.2,12/02/2023,Pune
+1434,Customer_433,61.0,FEMALE,Sports,1286.64,16.5,3.8,2023-09-01,Mumbai
+1435,Customer_434,34.0,M,Beauty,568.34,21.2,1.8,06-30-2023,Chennai
+1436,Customer_435,27.0,Male,Sports,4429.4,28.6,2.5,26/03/2023,Pune
+1437,Customer_436,64.0,Male,Beauty,1828.55,45.1,1.4,2023-06-04,Chennai
+1438,Customer_437,,male,Books,726.32,19.7,3.5,10-02-2023,
+1439,Customer_438,33.0,female,Sports,1596.03,49.1,1.5,23/01/2023,Bangalore
+1440,Customer_439,41.0,female,Sports,2829.71,38.0,4.9,2023-04-25,Hyderabad
+1441,Customer_440,36.0,MALE,Electronics,6545.8,25.6,4.1,11-02-2023,Mumbai
+1442,Customer_441,25.0,female,Clothing,698.07,32.2,2.6,26/10/2023,Kolkata
+1443,Customer_442,48.0,MALE,Home & Kitchen,4546.31,5.1,3.3,2023-04-09,Delhi
+1444,Customer_443,38.0,F,Sports,5645.44,42.2,4.6,04-14-2023,Bangalore
+1445,Customer_444,34.0,F,Home & Kitchen,5163.92,29.1,3.2,20/02/2023,Ahmedabad
+1446,Customer_445,40.0,FEMALE,Beauty,2217.99,49.3,1.7,2023-12-28,Mumbai
+1447,Customer_446,54.0,Female,Sports,2187.54,31.8,2.5,04-22-2023,Mumbai
+1448,Customer_447,33.0,F,Beauty,1232.38,41.7,,01/09/2023,Kolkata
+1449,Customer_448,23.0,F,Sports,2991.86,40.0,3.6,2023-06-18,Delhi
+1450,Customer_449,25.0,Male,Books,1715.56,17.3,3.6,03-13-2023,Delhi
+1451,Customer_450,42.0,Female,Electronics,2462.92,13.0,4.5,19/05/2023,Chennai
+1452,Customer_451,35.0,Male,Beauty,1318.83,21.5,4.6,2023-12-02,Hyderabad
+1453,Customer_452,42.0,male,Clothing,2829.78,23.4,,08-19-2023,Kolkata
+1454,Customer_453,29.0,MALE,Clothing,3679.91,12.0,,27/08/2023,Bangalore
+1455,Customer_454,32.0,MALE,Books,516.67,44.7,3.2,2023-09-10,Hyderabad
+1456,Customer_455,43.0,male,Books,3778.68,27.1,4.0,02-18-2023,Bangalore
+1457,Customer_456,58.0,MALE,Clothing,1754.35,48.9,4.0,30/10/2023,Mumbai
+1458,Customer_457,62.0,Female,Beauty,,40.5,3.4,2023-03-13,Pune
+1459,Customer_458,43.0,Female,Clothing,1328.81,27.8,,09-20-2023,Pune
+1460,Customer_459,64.0,F,Electronics,1152.98,47.4,4.2,18/11/2023,Kolkata
+1461,Customer_460,49.0,MALE,Sports,5131.64,25.2,,2023-08-10,Delhi
+1462,Customer_461,27.0,male,Electronics,,44.4,1.3,03-18-2023,Delhi
+1463,Customer_462,33.0,M,Clothing,3918.52,17.9,2.9,03/03/2023,Ahmedabad
+1464,Customer_463,24.0,female,Sports,1523.38,18.9,1.7,2023-06-06,Mumbai
+1465,Customer_464,34.0,F,Clothing,,20.9,2.3,10-21-2023,
+1466,Customer_465,40.0,female,Electronics,937.69,27.3,1.1,05/05/2023,Bangalore
+1467,Customer_466,43.0,male,Electronics,1902.14,27.7,,2023-08-17,Mumbai
+1468,Customer_467,38.0,MALE,Beauty,986.71,24.8,,12-06-2023,Ahmedabad
+1469,Customer_468,39.0,MALE,Beauty,280.12,15.3,3.5,10/06/2023,Kolkata
+1470,Customer_469,24.0,female,Electronics,834.9,46.4,3.7,2023-01-29,Bangalore
+1471,Customer_470,31.0,M,Sports,212.8,29.4,4.3,04-24-2023,Hyderabad
+1472,Customer_471,32.0,MALE,Beauty,7865.94,20.4,1.9,20/03/2023,Delhi
+1473,Customer_472,24.0,M,Beauty,,32.6,1.5,2023-01-23,Delhi
+1474,Customer_473,26.0,Male,Home & Kitchen,1205.57,38.4,4.4,04-16-2023,Pune
+1475,Customer_474,25.0,Female,Home & Kitchen,,48.0,1.6,11/05/2023,Pune
+1476,Customer_475,40.0,female,Beauty,1048.7,25.0,4.9,2023-12-23,Ahmedabad
+1477,Customer_476,46.0,MALE,Clothing,2423.96,5.6,4.4,06-22-2023,Kolkata
+1478,,35.0,M,Sports,3473.93,22.0,3.0,21/09/2023,Delhi
+1479,,48.0,FEMALE,Books,6065.75,23.9,4.9,2023-12-08,Ahmedabad
+1480,Customer_479,47.0,FEMALE,Beauty,1222.36,44.8,,10-12-2023,
+1481,Customer_480,56.0,MALE,Home & Kitchen,3258.46,19.7,2.2,02/01/2023,Hyderabad
+1482,,52.0,Female,Sports,818.3,47.7,3.6,2023-08-21,Hyderabad
+1483,Customer_482,35.0,Female,Sports,9477.93,24.3,2.4,09-08-2023,Chennai
+1484,Customer_483,59.0,Male,Home & Kitchen,252.21,48.7,,17/11/2023,Bangalore
+1485,Customer_484,56.0,Female,Sports,2050.3,0.4,1.3,2023-04-18,Pune
+1486,Customer_485,34.0,Female,Sports,,44.9,3.2,10-03-2023,Bangalore
+1487,Customer_486,31.0,F,Home & Kitchen,2529.8,46.6,3.4,29/06/2023,Pune
+1488,Customer_487,48.0,FEMALE,Electronics,456.55,48.1,3.6,2023-08-01,Chennai
+1489,Customer_488,41.0,male,Beauty,5778.41,0.7,2.0,10-20-2023,Delhi
+1490,Customer_489,52.0,FEMALE,Clothing,599.79,8.6,2.5,13/03/2023,Ahmedabad
+1491,,61.0,FEMALE,Books,2149.71,32.7,,2023-10-10,Kolkata
+1492,Customer_491,62.0,MALE,Clothing,703.8,1.3,1.8,06-24-2023,Bangalore
+1493,Customer_492,51.0,FEMALE,Electronics,934.08,3.2,4.3,03/05/2023,Pune
+1494,,20.0,Male,Electronics,1781.34,11.1,3.3,2023-08-15,Bangalore
+1495,Customer_494,54.0,Male,Sports,1279.8,25.6,4.0,10-28-2023,Delhi
+1496,Customer_495,60.0,female,Clothing,549.24,27.3,3.9,24/03/2023,Kolkata
+1497,Customer_496,57.0,Female,Electronics,,1.7,1.8,2023-09-10,Mumbai
+1498,Customer_497,43.0,female,Clothing,1283.07,8.5,3.3,05-26-2023,Pune
+1499,Customer_498,40.0,F,Electronics,3031.72,25.0,4.5,30/04/2023,Ahmedabad
+1500,Customer_499,61.0,FEMALE,Books,4764.87,29.7,,2023-03-06,Mumbai
+1501,,,M,Electronics,375.76,7.4,,10-08-2023,
+1502,Customer_501,32.0,Female,Clothing,1198.8,19.9,2.8,10/10/2023,Kolkata
+1503,Customer_502,21.0,M,Sports,411.27,45.2,1.6,2023-04-16,
+1504,,46.0,FEMALE,Clothing,233.46,49.9,2.6,10-27-2023,Bangalore
+1505,Customer_504,39.0,male,Home & Kitchen,,49.4,4.8,17/04/2023,Pune
+1506,Customer_505,42.0,F,Clothing,2044.87,44.1,2.3,2023-02-05,Ahmedabad
+1507,Customer_506,,Female,Books,555.91,19.7,,05-27-2023,Bangalore
+1508,Customer_507,35.0,female,Beauty,732.66,34.3,4.5,19/09/2023,Chennai
+1509,Customer_508,50.0,female,Books,247.99,20.8,2.4,2023-06-08,Chennai
+1510,Customer_509,,Female,Books,3802.98,199.3,1.3,09-22-2023,Bangalore
+1511,Customer_510,62.0,MALE,Electronics,7553.16,15.5,3.9,21/07/2023,Pune
+1512,Customer_511,59.0,female,Books,,30.3,,2023-06-04,Ahmedabad
+1513,Customer_512,61.0,FEMALE,Clothing,726.56,26.2,4.1,01-13-2023,Kolkata
+1513,Customer_513,19.0,FEMALE,Beauty,4256.12,1.2,,24/10/2023,Delhi
+1515,Customer_514,52.0,MALE,Sports,5419.95,39.5,,2023-11-18,
+1516,Customer_515,,Female,Books,1288.17,0.6,4.1,03-26-2023,Delhi
+1517,Customer_516,51.0,Male,Clothing,303.9,14.7,,07/10/2023,Ahmedabad
+1518,Customer_517,47.0,female,Electronics,280.38,0.3,2.8,2023-09-02,Hyderabad
+1519,Customer_518,30.0,MALE,Electronics,1906.4,18.8,2.5,10-27-2023,Kolkata
+1520,Customer_519,30.0,Female,Sports,,3.2,2.5,28/12/2023,Ahmedabad
+1521,Customer_520,35.0,Female,Sports,258.14,45.7,3.1,2023-12-20,Bangalore
+1521,Customer_521,,MALE,Clothing,1950.55,20.8,4.2,11-12-2023,
+1523,Customer_522,49.0,female,Sports,222.73,23.0,2.4,09/01/2023,Pune
+1524,Customer_523,,Male,Sports,,17.5,,2023-09-04,Bangalore
+1525,Customer_524,,female,Electronics,931.81,31.4,3.7,11-08-2023,Pune
+1526,Customer_525,63.0,Female,Clothing,282.18,39.2,2.1,05/10/2023,Ahmedabad
+1527,Customer_526,46.0,Male,Beauty,,32.4,2.1,2023-08-26,Bangalore
+1527,Customer_527,46.0,FEMALE,Sports,1213.95,37.4,4.7,07-22-2023,Chennai
+1529,Customer_528,61.0,M,Clothing,7484.02,45.3,3.9,04/09/2023,
+1530,Customer_529,,male,Books,1771.4,43.2,3.3,2023-08-23,Ahmedabad
+1531,Customer_530,61.0,female,Electronics,843.83,33.7,3.6,03-22-2023,Bangalore
+1532,Customer_531,64.0,F,Beauty,,10.7,1.1,22/12/2023,Mumbai
+1533,Customer_532,27.0,Female,Electronics,833.51,194.1,,2023-01-13,Delhi
+1534,Customer_533,,Male,Electronics,4891.89,25.3,3.0,11-23-2023,Hyderabad
+1535,Customer_534,42.0,MALE,Home & Kitchen,,35.9,3.2,16/01/2023,Kolkata
+1536,Customer_535,56.0,FEMALE,Clothing,1796.43,41.6,2.4,2023-02-14,Kolkata
+1537,Customer_536,37.0,MALE,Books,303.79,37.1,7.5,11-17-2023,Ahmedabad
+1538,,22.0,MALE,Sports,1310.67,42.3,1.8,19/05/2023,Delhi
+1539,Customer_538,18.0,Male,Books,3771.92,3.2,4.8,2023-11-22,Bangalore
+1540,Customer_539,47.0,M,Clothing,3476.18,1.6,2.6,05-28-2023,Kolkata
+1541,Customer_540,20.0,female,Electronics,708.03,12.9,,21/12/2023,Pune
+1542,Customer_541,62.0,F,Home & Kitchen,712.57,45.0,1.2,2023-08-24,Delhi
+1543,Customer_542,31.0,FEMALE,Clothing,3599.88,41.2,1.2,07-10-2023,Chennai
+1544,Customer_543,,MALE,Beauty,5529.94,34.1,3.9,11/04/2023,Mumbai
+1545,Customer_544,21.0,Male,Beauty,400.44,35.0,3.2,2023-04-15,Pune
+1546,Customer_545,35.0,MALE,Clothing,1395.89,36.3,3.0,09-07-2023,Kolkata
+1547,,54.0,M,Sports,1023.33,47.1,,04/04/2023,Pune
+1548,Customer_547,42.0,Female,Books,4291.06,41.6,4.0,2023-08-08,Bangalore
+1549,Customer_548,18.0,MALE,Books,374.44,31.2,,10-25-2023,Chennai
+1549,Customer_549,63.0,M,Sports,674.3,33.3,1.8,05/12/2023,Mumbai
+1551,Customer_550,32.0,female,Home & Kitchen,2992.43,10.7,2.8,2023-05-13,Chennai
+1552,Customer_551,26.0,FEMALE,Electronics,305.31,32.9,,12-27-2023,Delhi
+1553,Customer_552,,FEMALE,Electronics,1556.66,21.2,2.0,04/06/2023,Bangalore
+1554,Customer_553,41.0,MALE,Beauty,1367.18,7.6,3.6,2023-01-28,Pune
+1555,Customer_554,21.0,M,Home & Kitchen,1014.14,40.3,,10-09-2023,Pune
+1556,Customer_555,29.0,Male,Sports,1203.64,25.5,4.3,26/04/2023,Delhi
+1557,Customer_556,54.0,Male,Clothing,,48.9,2.7,2023-11-01,Pune
+1558,Customer_557,54.0,male,Books,551.97,14.1,1.3,08-22-2023,
+1559,Customer_558,60.0,M,Clothing,1897.24,24.0,2.1,01/01/2023,Bangalore
+1560,Customer_559,23.0,Female,Books,3473.95,22.4,4.9,2023-12-14,Delhi
+1561,,56.0,MALE,Clothing,3055.57,6.0,3.4,08-28-2023,Bangalore
+1562,Customer_561,63.0,F,Sports,534.24,21.3,3.8,27/02/2023,
+1563,Customer_562,41.0,F,Sports,523.27,14.4,1.0,2023-12-01,Bangalore
+1564,Customer_563,28.0,female,Home & Kitchen,824.43,8.0,3.1,07-02-2023,Bangalore
+1565,Customer_564,,male,Clothing,1095.94,14.1,,03/12/2023,Mumbai
+1566,Customer_565,,M,Clothing,1250.04,11.7,3.3,2023-01-26,Delhi
+1567,,42.0,Female,Home & Kitchen,2476.98,36.7,5.6,03-18-2023,Bangalore
+1568,Customer_567,,male,Home & Kitchen,316.7,1.5,4.9,05/08/2023,Chennai
+1569,Customer_568,21.0,Male,Sports,270.58,30.9,3.2,2023-11-24,Bangalore
+1570,Customer_569,25.0,female,Sports,1194.87,38.0,2.8,11-21-2023,Delhi
+1571,Customer_570,37.0,MALE,Beauty,2589.13,24.0,,19/09/2023,Ahmedabad
+1572,Customer_571,46.0,MALE,Clothing,629.94,46.6,,2023-01-23,Pune
+1573,Customer_572,62.0,MALE,Sports,2251.68,35.4,1.3,09-01-2023,Kolkata
+1574,Customer_573,63.0,M,Sports,801.75,37.4,2.9,07/06/2023,Mumbai
+1575,Customer_574,27.0,F,Clothing,4544.62,9.8,2.0,2023-07-25,Pune
+1576,Customer_575,60.0,Female,Home & Kitchen,4720.78,38.9,,11-06-2023,Delhi
+1577,Customer_576,51.0,MALE,Clothing,905.61,41.6,2.8,28/03/2023,Hyderabad
+1578,Customer_577,43.0,MALE,Electronics,722.71,18.1,3.3,2023-09-24,Kolkata
+1579,Customer_578,58.0,Male,Clothing,1259.69,10.7,2.4,05-14-2023,Pune
+1580,Customer_579,20.0,FEMALE,Electronics,750.27,19.3,1.7,24/09/2023,Bangalore
+1581,Customer_580,23.0,male,Clothing,2431.83,37.0,3.0,2023-11-29,Kolkata
+1582,Customer_581,22.0,MALE,Electronics,3698.14,20.9,,09-25-2023,Bangalore
+1583,Customer_582,22.0,female,Electronics,2436.15,36.8,3.7,22/02/2023,Mumbai
+1584,Customer_583,64.0,male,Clothing,3678.53,5.7,2.4,2023-04-09,Bangalore
+1585,Customer_584,40.0,F,Beauty,1211.65,40.3,4.7,09-04-2023,Kolkata
+1586,Customer_585,26.0,male,Sports,539.96,12.7,4.6,05/02/2023,
+1587,Customer_586,52.0,Female,Books,2878.45,12.4,1.8,2023-01-28,Chennai
+1588,Customer_587,37.0,Male,Sports,1094.06,29.5,1.2,08-08-2023,Ahmedabad
+1589,Customer_588,59.0,M,Electronics,2425.04,3.5,4.0,12/04/2023,Pune
+1590,Customer_589,52.0,Female,Clothing,831.19,1.3,4.3,2023-09-20,Delhi
+1591,Customer_590,35.0,F,Clothing,369.44,13.1,4.9,09-28-2023,Ahmedabad
+1592,Customer_591,34.0,female,Clothing,10007.64,26.9,4.6,12/08/2023,Mumbai
+1593,Customer_592,41.0,F,Clothing,539.68,45.4,3.4,2023-05-19,Hyderabad
+1594,Customer_593,20.0,F,Beauty,9117.12,42.3,3.1,10-07-2023,Ahmedabad
+1595,Customer_594,,male,Books,7769.01,24.5,1.1,13/10/2023,Pune
+1596,Customer_595,52.0,female,Home & Kitchen,3357.99,1.9,2.0,2023-09-07,Delhi
+1597,Customer_596,55.0,Female,Electronics,,26.8,,11-18-2023,Mumbai
+1598,Customer_597,,F,Books,1924.59,35.2,3.5,13/11/2023,Kolkata
+1599,Customer_598,64.0,Female,Sports,,17.0,3.2,2023-03-19,Mumbai
+1600,Customer_599,42.0,MALE,Home & Kitchen,883.4,5.6,4.0,10-24-2023,
+1601,Customer_600,26.0,MALE,Home & Kitchen,1461.03,13.9,2.1,04/12/2023,Pune
+1602,Customer_601,21.0,MALE,Clothing,2131.96,38.6,3.3,2023-11-03,Delhi
+1603,Customer_602,31.0,M,Books,1259.31,17.6,1.4,12-17-2023,Ahmedabad
+1604,Customer_603,,male,Sports,1315.44,40.6,2.7,13/01/2023,Delhi
+1605,Customer_604,51.0,Female,Clothing,1001.81,16.0,,2023-12-12,Bangalore
+1606,Customer_605,28.0,MALE,Clothing,1861.29,8.2,3.8,03-23-2023,Hyderabad
+1607,Customer_606,58.0,MALE,Beauty,4001.92,21.8,5.0,09/01/2023,Chennai
+1608,Customer_607,20.0,female,Electronics,650.11,22.6,2.1,2023-08-01,Bangalore
+1609,Customer_608,45.0,F,Home & Kitchen,,0.8,3.0,02-17-2023,Mumbai
+1610,Customer_609,46.0,MALE,Sports,2536.49,5.9,2.3,18/02/2023,
+1611,Customer_610,26.0,M,Home & Kitchen,3666.3,9.2,,2023-11-05,Hyderabad
+1612,Customer_611,20.0,female,Books,1824.72,5.7,4.4,02-09-2023,Delhi
+1613,Customer_612,42.0,male,Electronics,,17.1,3.7,29/12/2023,Hyderabad
+1614,Customer_613,51.0,FEMALE,Clothing,232.67,48.2,4.5,2023-10-07,Pune
+1615,Customer_614,29.0,FEMALE,Electronics,3611.68,25.5,1.8,08-14-2023,Hyderabad
+1616,Customer_615,59.0,M,Clothing,281.93,31.4,4.5,18/04/2023,Mumbai
+1617,Customer_616,26.0,M,Electronics,4612.98,17.8,1.2,2023-09-02,Pune
+1618,Customer_617,32.0,M,Clothing,9847.34,16.2,,09-12-2023,Pune
+1619,Customer_618,57.0,F,Home & Kitchen,896.47,1.2,2.3,02/02/2023,Bangalore
+1620,Customer_619,42.0,FEMALE,Home & Kitchen,672.25,25.0,,2023-01-23,Hyderabad
+1621,Customer_620,22.0,MALE,Home & Kitchen,3099.43,24.2,3.0,11-29-2023,Delhi
+1622,Customer_621,28.0,Male,Home & Kitchen,783.45,7.9,4.8,23/02/2023,Kolkata
+1623,Customer_622,51.0,M,Electronics,4213.31,38.2,1.2,2023-11-05,Bangalore
+1624,Customer_623,41.0,female,Clothing,417.05,24.6,2.4,02-18-2023,Delhi
+1625,Customer_624,32.0,FEMALE,Home & Kitchen,469.25,16.9,4.4,19/03/2023,Hyderabad
+1626,Customer_625,55.0,female,Electronics,,7.3,2.6,2023-12-02,Bangalore
+1626,,25.0,male,Clothing,2440.73,27.6,1.8,12-24-2023,Hyderabad
+1628,Customer_627,22.0,Female,Electronics,3953.16,37.6,2.7,02/05/2023,Mumbai
+1629,Customer_628,43.0,Female,Beauty,984.1,14.1,2.5,2023-12-25,Bangalore
+1630,Customer_629,35.0,Male,Home & Kitchen,2457.01,10.9,,03-31-2023,Delhi
+1631,Customer_630,23.0,F,Books,,26.1,4.0,12/12/2023,Mumbai
+1632,Customer_631,54.0,MALE,Electronics,,7.8,3.0,2023-07-12,Chennai
+1633,Customer_632,30.0,F,Home & Kitchen,2494.76,33.3,5.0,09-01-2023,Delhi
+1634,Customer_633,45.0,MALE,Sports,1913.02,30.3,,29/05/2023,Kolkata
+1635,Customer_634,22.0,M,Clothing,1320.95,4.4,1.2,2023-05-26,Ahmedabad
+1636,,30.0,FEMALE,Beauty,845.71,1.8,2.0,11-12-2023,Hyderabad
+1636,Customer_636,34.0,MALE,Home & Kitchen,3127.05,31.0,2.7,21/05/2023,Delhi
+1638,Customer_637,57.0,FEMALE,Sports,713.07,14.7,1.6,2023-10-13,Chennai
+1639,Customer_638,62.0,Male,Electronics,,4.3,4.8,12-05-2023,Delhi
+1640,,49.0,male,Electronics,731.4,38.0,,21/04/2023,Mumbai
+1641,Customer_640,46.0,male,Sports,2163.42,15.7,2.1,2023-04-18,Pune
+1642,Customer_641,20.0,Female,Beauty,2949.35,23.0,,10-08-2023,Ahmedabad
+1643,Customer_642,57.0,male,Sports,693.63,11.8,3.9,19/02/2023,Delhi
+1644,Customer_643,51.0,M,Clothing,323.63,31.4,,2023-01-14,Bangalore
+1645,Customer_644,57.0,female,Electronics,480.76,15.1,4.5,05-14-2023,Kolkata
+1646,Customer_645,44.0,male,Sports,2062.79,48.4,3.1,17/03/2023,Chennai
+1647,Customer_646,30.0,Male,Books,3986.87,35.1,4.1,2023-03-25,
+1648,Customer_647,62.0,M,Books,292.08,6.8,3.2,12-09-2023,Chennai
+1649,Customer_648,50.0,male,Sports,2849.66,20.8,3.2,07/06/2023,Pune
+1650,,23.0,F,Clothing,1035.03,19.3,1.5,2023-10-13,Mumbai
+1651,Customer_650,41.0,MALE,Electronics,1502.2,26.7,1.5,11-10-2023,Bangalore
+1652,Customer_651,36.0,male,Books,5486.2,42.1,3.1,04/04/2023,Hyderabad
+1653,Customer_652,33.0,F,Sports,1006.85,29.2,2.1,2023-10-24,Delhi
+1654,Customer_653,57.0,M,Sports,1452.24,3.1,1.1,04-04-2023,Mumbai
+1655,Customer_654,45.0,male,Home & Kitchen,227.55,32.8,,26/02/2023,Ahmedabad
+1656,Customer_655,50.0,F,Sports,99999.0,0.4,1.1,2023-06-13,Chennai
+1657,Customer_656,58.0,female,Clothing,798.41,39.0,3.4,11-16-2023,Pune
+1658,Customer_657,30.0,FEMALE,Books,256.49,33.3,3.2,08/04/2023,Kolkata
+1659,Customer_658,60.0,Female,Home & Kitchen,2195.95,15.4,4.9,2023-01-16,Chennai
+1660,Customer_659,62.0,M,Books,1311.64,14.6,,12-10-2023,Kolkata
+1660,Customer_660,42.0,F,Books,1788.79,39.9,1.3,19/03/2023,Pune
+1662,Customer_661,59.0,Male,Clothing,583.89,39.2,3.2,2023-12-12,
+1663,Customer_662,53.0,FEMALE,Sports,901.76,17.6,4.4,03-13-2023,Pune
+1664,Customer_663,44.0,male,Clothing,2380.24,14.9,,27/09/2023,
+1665,Customer_664,55.0,F,Sports,6922.19,28.0,,2023-10-14,Delhi
+1666,Customer_665,24.0,FEMALE,Home & Kitchen,303.46,0.4,2.3,03-07-2023,Hyderabad
+1667,Customer_666,,MALE,Clothing,,4.1,4.6,09/03/2023,Delhi
+1668,Customer_667,60.0,FEMALE,Clothing,1920.2,6.3,1.8,2023-07-12,Ahmedabad
+1669,Customer_668,62.0,F,Beauty,1859.86,9.3,3.5,02-24-2023,Ahmedabad
+1670,Customer_669,48.0,F,Electronics,1587.41,25.6,2.6,17/06/2023,Bangalore
+1671,Customer_670,40.0,MALE,Clothing,343.84,49.6,1.2,2023-01-25,Delhi
+1672,Customer_671,59.0,Female,Beauty,388.35,32.6,2.4,05-11-2023,Pune
+1673,Customer_672,27.0,FEMALE,Electronics,2037.15,3.1,2.1,21/11/2023,Pune
+1674,Customer_673,49.0,MALE,Sports,1033.94,26.3,,2023-04-12,Bangalore
+1675,,60.0,MALE,Sports,5184.3,24.8,4.8,10-09-2023,Chennai
+1676,Customer_675,47.0,FEMALE,Sports,1243.74,7.2,2.1,23/10/2023,Pune
+1677,Customer_676,56.0,Male,Beauty,509.29,46.0,4.2,2023-10-21,Bangalore
+1678,Customer_677,48.0,MALE,Beauty,2708.56,22.0,1.2,09-20-2023,
+1678,Customer_678,,Male,Electronics,,49.7,,30/04/2023,Hyderabad
+1680,Customer_679,53.0,female,Sports,1690.86,21.0,1.3,2023-08-19,Pune
+1681,Customer_680,19.0,FEMALE,Books,2593.55,30.4,4.7,10-18-2023,Mumbai
+1682,Customer_681,31.0,MALE,Clothing,4810.46,5.2,4.1,10/06/2023,Bangalore
+1683,Customer_682,30.0,Female,Beauty,3342.27,22.7,,2023-06-10,Kolkata
+1684,,-5.0,MALE,Beauty,2456.25,11.9,4.3,03-19-2023,Ahmedabad
+1685,Customer_684,29.0,F,Beauty,2476.58,41.8,,07/02/2023,Delhi
+1686,Customer_685,56.0,M,Electronics,6034.75,39.2,4.9,2023-01-28,Bangalore
+1687,Customer_686,19.0,Female,Sports,901.45,41.2,3.9,04-10-2023,Chennai
+1688,Customer_687,49.0,MALE,Books,202.23,36.2,4.7,21/10/2023,Pune
+1689,Customer_688,,Female,Clothing,834.78,41.6,3.1,2023-05-04,Bangalore
+1690,Customer_689,,FEMALE,Clothing,691.52,10.0,,04-02-2023,Hyderabad
+1691,Customer_690,44.0,Male,Sports,2368.44,184.9,3.1,12/09/2023,Bangalore
+1692,Customer_691,58.0,female,Books,2208.67,34.6,1.5,2023-04-07,Hyderabad
+1693,Customer_692,34.0,female,Electronics,2000.15,31.9,3.4,01-06-2023,Ahmedabad
+1694,Customer_693,57.0,FEMALE,Beauty,232.75,35.8,8.5,18/06/2023,Ahmedabad
+1695,Customer_694,48.0,FEMALE,Beauty,2809.64,11.2,,2023-09-28,Pune
+1696,Customer_695,51.0,Female,Sports,,4.9,1.0,04-18-2023,Delhi
+1697,Customer_696,41.0,FEMALE,Clothing,2387.58,45.8,1.8,26/10/2023,Pune
+1698,Customer_697,62.0,Female,Beauty,1826.47,28.0,3.0,2023-02-16,Chennai
+1699,Customer_698,,FEMALE,Clothing,1039.32,7.7,4.8,04-09-2023,
+1700,Customer_699,23.0,MALE,Clothing,489.07,39.7,2.5,14/01/2023,Delhi
+1701,Customer_700,36.0,FEMALE,Sports,398.36,45.7,2.7,2023-07-13,Delhi
+1702,Customer_701,47.0,male,Home & Kitchen,3761.86,8.5,3.9,06-06-2023,Ahmedabad
+1703,Customer_702,24.0,F,Home & Kitchen,5211.79,40.9,3.4,03/06/2023,Mumbai
+1704,Customer_703,27.0,Male,Home & Kitchen,2298.43,46.7,,2023-04-25,Bangalore
+1705,Customer_704,,F,Books,418.37,46.9,2.6,09-15-2023,Pune
+1706,Customer_705,49.0,M,Sports,1228.42,45.7,1.9,25/05/2023,Bangalore
+1707,Customer_706,51.0,M,Clothing,2810.82,27.3,4.9,2023-10-18,Bangalore
+1708,Customer_707,45.0,female,Beauty,3226.63,17.8,1.5,01-10-2023,Pune
+1709,Customer_708,32.0,Male,Books,,0.4,2.5,02/08/2023,Chennai
+1710,Customer_709,47.0,F,Home & Kitchen,200.06,3.0,1.1,2023-08-21,Delhi
+1711,Customer_710,54.0,female,Electronics,2690.54,21.4,1.9,06-20-2023,Hyderabad
+1712,Customer_711,46.0,M,Books,1081.97,20.0,4.1,21/01/2023,Mumbai
+1713,Customer_712,39.0,Female,Books,,9.2,1.8,2023-01-15,Delhi
+1714,Customer_713,21.0,Male,Sports,225.96,19.8,1.3,05-06-2023,Bangalore
+1715,Customer_714,37.0,Male,Beauty,,8.7,2.9,07/12/2023,Mumbai
+1716,Customer_715,49.0,FEMALE,Books,4009.64,42.4,1.0,2023-12-07,Hyderabad
+1717,Customer_716,53.0,FEMALE,Beauty,,14.9,1.3,08-01-2023,Delhi
+1718,Customer_717,21.0,F,Sports,,29.9,4.2,07/07/2023,Delhi
+1719,Customer_718,44.0,FEMALE,Electronics,1644.99,25.1,4.1,2023-06-21,Chennai
+1720,Customer_719,34.0,FEMALE,Clothing,377.79,2.6,,09-04-2023,Delhi
+1721,Customer_720,,MALE,Clothing,,47.1,4.4,05/01/2023,Delhi
+1722,Customer_721,39.0,male,Home & Kitchen,1156.0,26.4,3.7,2023-08-19,Hyderabad
+1723,Customer_722,34.0,F,Home & Kitchen,2068.58,16.3,1.2,07-20-2023,Hyderabad
+1724,Customer_723,27.0,FEMALE,Electronics,1184.42,7.9,4.1,29/05/2023,Mumbai
+1725,Customer_724,18.0,Female,Clothing,749.66,16.9,4.4,2023-03-13,Bangalore
+1726,Customer_725,39.0,MALE,Home & Kitchen,399.56,1.0,4.2,08-14-2023,
+1727,Customer_726,43.0,MALE,Beauty,956.43,18.2,3.0,15/03/2023,Mumbai
+1728,Customer_727,35.0,MALE,Books,403.28,26.6,,2023-11-03,Delhi
+1729,Customer_728,31.0,Female,Sports,589.35,43.6,4.4,06-18-2023,Ahmedabad
+1730,Customer_729,64.0,female,Home & Kitchen,8938.01,34.4,3.9,06/09/2023,Mumbai
+1731,Customer_730,46.0,Male,Electronics,1374.35,5.6,4.9,2023-10-07,Ahmedabad
+1732,Customer_731,29.0,female,Clothing,1718.03,7.4,1.6,06-01-2023,Mumbai
+1733,Customer_732,53.0,Female,Electronics,4336.9,21.4,1.9,12/08/2023,Mumbai
+1734,Customer_733,52.0,male,Sports,11038.22,9.8,1.8,2023-08-13,Ahmedabad
+1735,Customer_734,29.0,Male,Sports,1947.97,1.4,4.2,02-07-2023,Pune
+1736,Customer_735,24.0,Female,Electronics,3547.67,40.3,,13/02/2023,Mumbai
+1737,Customer_736,46.0,male,Home & Kitchen,991.84,1.0,1.3,2023-07-04,Ahmedabad
+1737,,28.0,F,Home & Kitchen,929.83,41.5,,08-29-2023,
+1739,Customer_738,,M,Clothing,1230.68,7.2,1.1,27/11/2023,Kolkata
+1740,Customer_739,23.0,MALE,Beauty,2432.58,48.7,4.3,2023-12-17,Kolkata
+1740,Customer_740,64.0,FEMALE,Clothing,,30.2,,07-29-2023,Kolkata
+1742,Customer_741,32.0,Female,Books,957.37,36.7,4.4,23/01/2023,Kolkata
+1743,Customer_742,49.0,M,Beauty,485.92,5.5,3.2,2023-05-04,Pune
+1744,Customer_743,28.0,female,Books,2201.5,43.1,,03-27-2023,Bangalore
+1745,Customer_744,40.0,M,Clothing,474.68,42.0,4.7,12/02/2023,Ahmedabad
+1746,Customer_745,43.0,Female,Beauty,1927.84,114.3,1.0,2023-02-09,Mumbai
+1747,Customer_746,51.0,M,Beauty,2564.57,25.1,1.3,10-30-2023,Chennai
+1748,Customer_747,63.0,MALE,Books,2612.03,36.1,,18/06/2023,Kolkata
+1749,,51.0,Male,Electronics,3000.56,0.3,3.7,2023-06-24,Delhi
+1750,Customer_749,46.0,Female,Home & Kitchen,99999.0,29.6,4.6,01-20-2023,Kolkata
+1751,Customer_750,21.0,male,Beauty,1586.13,42.4,2.8,19/04/2023,Kolkata
+1752,Customer_751,,M,Beauty,2820.51,17.8,3.4,2023-07-12,Delhi
+1753,Customer_752,52.0,Male,Books,2130.82,5.4,1.8,09-01-2023,Pune
+1754,Customer_753,30.0,MALE,Beauty,613.16,21.0,4.2,20/11/2023,Delhi
+1755,Customer_754,58.0,female,Books,252.05,36.4,,2023-10-07,Delhi
+1756,Customer_755,56.0,female,Electronics,869.66,5.4,2.1,08-16-2023,Pune
+1757,Customer_756,32.0,MALE,Beauty,1370.5,10.3,3.0,05/02/2023,Delhi
+1758,,46.0,M,Sports,2119.99,7.4,1.3,2023-02-14,Mumbai
+1759,Customer_758,,female,Clothing,,39.8,3.2,01-28-2023,Kolkata
+1760,Customer_759,28.0,male,Electronics,,3.1,3.0,03/06/2023,Bangalore
+1761,Customer_760,49.0,Female,Sports,468.32,34.3,1.6,2023-01-23,Pune
+1761,Customer_761,19.0,Male,Electronics,6819.79,126.3,2.8,07-26-2023,Chennai
+1763,Customer_762,64.0,F,Home & Kitchen,428.68,37.8,2.3,01/04/2023,Pune
+1764,Customer_763,31.0,M,Electronics,1502.06,48.2,3.1,2023-12-25,Hyderabad
+1765,,37.0,female,Electronics,1961.67,5.7,3.3,02-07-2023,Chennai
+1766,Customer_765,39.0,Female,Home & Kitchen,1759.04,15.7,1.0,16/08/2023,Hyderabad
+1767,Customer_766,28.0,F,Beauty,,40.5,4.0,2023-07-21,Ahmedabad
+1768,Customer_767,44.0,male,Clothing,317.44,13.3,3.9,12-16-2023,Ahmedabad
+1769,Customer_768,20.0,female,Sports,99999.0,10.8,,05/11/2023,Pune
+1770,Customer_769,34.0,female,Books,1961.79,41.3,1.2,2023-09-11,Hyderabad
+1771,,61.0,Male,Clothing,1772.04,49.4,4.0,02-07-2023,Chennai
+1772,,,male,Electronics,732.47,27.8,,09/08/2023,Mumbai
+1773,Customer_772,46.0,male,Books,,13.9,2.0,2023-07-06,Pune
+1774,Customer_773,38.0,M,Home & Kitchen,3630.35,19.9,2.3,02-12-2023,Pune
+1775,Customer_774,64.0,F,Clothing,284.94,8.5,1.7,25/12/2023,Delhi
+1776,Customer_775,33.0,Male,Beauty,1578.83,38.1,3.3,2023-04-24,Pune
+1777,Customer_776,54.0,M,Sports,2537.92,38.7,1.6,09-17-2023,Kolkata
+1778,Customer_777,37.0,Male,Clothing,781.54,43.8,,05/01/2023,Ahmedabad
+1779,Customer_778,23.0,male,Clothing,,1.3,3.8,2023-03-09,Kolkata
+1780,Customer_779,,Male,Beauty,2101.96,28.1,3.2,08-16-2023,Pune
+1781,Customer_780,22.0,Male,Books,4764.3,10.7,2.5,03/05/2023,Ahmedabad
+1782,Customer_781,,Male,Home & Kitchen,3520.67,17.0,2.7,2023-06-22,Ahmedabad
+1783,Customer_782,18.0,FEMALE,Beauty,1949.96,39.2,3.2,12-02-2023,Mumbai
+1784,Customer_783,55.0,Female,Home & Kitchen,,9.6,1.0,02/06/2023,Delhi
+1785,Customer_784,32.0,Female,Beauty,1107.7,31.9,1.3,2023-09-24,Bangalore
+1786,Customer_785,,F,Clothing,2248.67,32.7,,06-06-2023,Hyderabad
+1787,,52.0,F,Home & Kitchen,1455.4,47.7,1.3,11/06/2023,Chennai
+1788,Customer_787,,MALE,Books,621.28,38.8,3.8,2023-08-02,Bangalore
+1789,Customer_788,41.0,male,Books,2619.57,40.2,4.7,01-26-2023,Delhi
+1790,Customer_789,,Male,Sports,,26.6,2.1,19/10/2023,Kolkata
+1791,Customer_790,35.0,male,Home & Kitchen,1088.27,9.3,2.5,2023-07-08,Kolkata
+1792,Customer_791,32.0,Female,Sports,,21.3,3.3,05-02-2023,Kolkata
+1793,Customer_792,61.0,FEMALE,Beauty,,27.5,4.5,18/08/2023,Mumbai
+1794,Customer_793,33.0,Male,Electronics,958.93,33.9,4.8,2023-02-28,Ahmedabad
+1795,Customer_794,44.0,M,Books,317.13,30.4,4.0,04-06-2023,
+1796,Customer_795,25.0,Female,Clothing,,19.7,1.3,19/09/2023,Chennai
+1797,Customer_796,63.0,Female,Books,2622.04,13.3,3.7,2023-12-20,Hyderabad
+1798,Customer_797,42.0,Female,Electronics,1005.0,8.4,2.6,11-08-2023,Pune
+1799,Customer_798,34.0,MALE,Clothing,2451.94,34.7,2.9,16/05/2023,Pune
+1800,Customer_799,46.0,Male,Home & Kitchen,1208.15,32.3,1.2,2023-12-16,Bangalore
+1801,Customer_800,25.0,F,Home & Kitchen,3023.26,34.4,1.8,10-10-2023,Hyderabad
+1802,Customer_801,32.0,female,Books,1410.95,18.6,4.2,30/04/2023,Delhi
+1803,Customer_802,44.0,M,Clothing,1263.01,13.1,2.8,2023-01-25,Hyderabad
+1804,Customer_803,63.0,M,Beauty,5658.44,38.0,2.2,12-08-2023,Mumbai
+1805,Customer_804,,male,Clothing,777.71,38.7,2.5,26/05/2023,Bangalore
+1806,Customer_805,20.0,Male,Sports,456.68,22.8,4.4,2023-01-12,Bangalore
+1807,Customer_806,46.0,F,Electronics,1956.75,30.6,4.0,03-28-2023,Mumbai
+1808,Customer_807,61.0,Female,Home & Kitchen,7168.41,18.7,2.1,19/04/2023,Hyderabad
+1809,,41.0,female,Books,1149.11,35.1,1.5,2023-12-11,Kolkata
+1810,Customer_809,20.0,Male,Clothing,,41.8,2.0,09-23-2023,Mumbai
+1811,Customer_810,37.0,Male,Home & Kitchen,1028.93,110.8,4.7,10/08/2023,Kolkata
+1811,Customer_811,63.0,MALE,Books,1610.16,25.6,3.3,2023-03-15,Chennai
+1813,Customer_812,32.0,F,Home & Kitchen,553.29,22.9,3.1,11-29-2023,Mumbai
+1814,Customer_813,42.0,female,Books,2346.49,32.1,3.4,06/11/2023,Kolkata
+1815,,47.0,Female,Home & Kitchen,12393.11,34.0,2.5,2023-04-12,Hyderabad
+1816,Customer_815,31.0,Male,Beauty,1402.01,27.9,4.2,05-17-2023,Kolkata
+1817,,24.0,M,Sports,1076.17,31.2,,10/07/2023,Mumbai
+1818,Customer_817,34.0,FEMALE,Electronics,1224.0,4.8,1.5,2023-05-22,Delhi
+1819,Customer_818,,M,Home & Kitchen,444.67,47.6,,12-23-2023,Pune
+1820,Customer_819,37.0,female,Electronics,4495.85,39.5,,14/03/2023,Mumbai
+1821,Customer_820,53.0,FEMALE,Home & Kitchen,1271.69,18.7,4.7,2023-11-24,Pune
+1822,Customer_821,26.0,Female,Clothing,1179.68,28.1,2.2,06-16-2023,Mumbai
+1823,Customer_822,55.0,female,Sports,2355.8,2.4,4.5,17/06/2023,Hyderabad
+1824,Customer_823,39.0,Male,Beauty,1366.91,2.1,4.1,2023-02-23,Chennai
+1825,Customer_824,,MALE,Sports,2289.58,12.5,2.0,09-16-2023,Chennai
+1826,Customer_825,41.0,MALE,Electronics,326.83,34.5,,21/04/2023,Pune
+1827,Customer_826,25.0,M,Clothing,3561.04,42.6,1.4,2023-08-20,Ahmedabad
+1828,Customer_827,28.0,MALE,Books,5843.69,28.0,,06-10-2023,Ahmedabad
+1829,Customer_828,,male,Sports,2292.6,26.6,1.8,18/12/2023,Hyderabad
+1830,Customer_829,34.0,female,Beauty,6382.99,20.1,2.5,2023-11-23,Kolkata
+1831,Customer_830,25.0,MALE,Clothing,528.41,8.1,3.0,01-19-2023,Hyderabad
+1832,Customer_831,38.0,male,Clothing,1497.94,5.9,3.9,17/10/2023,Ahmedabad
+1833,Customer_832,35.0,male,Electronics,2041.64,38.0,1.5,2023-02-19,Hyderabad
+1834,Customer_833,47.0,F,Beauty,1943.29,46.4,2.6,06-24-2023,Delhi
+1835,Customer_834,35.0,M,Clothing,,22.9,2.9,29/10/2023,Bangalore
+1836,,63.0,female,Clothing,1025.23,33.0,3.2,2023-07-03,Ahmedabad
+1837,Customer_836,64.0,male,Books,471.24,45.7,4.3,07-04-2023,Ahmedabad
+1838,Customer_837,48.0,Male,Electronics,1194.31,4.5,1.7,05/12/2023,Mumbai
+1839,Customer_838,55.0,MALE,Electronics,555.05,38.5,4.2,2023-11-03,Hyderabad
+1840,Customer_839,49.0,F,Beauty,2851.27,30.8,3.8,11-06-2023,Hyderabad
+1841,Customer_840,28.0,Female,Clothing,668.49,29.9,3.2,12/12/2023,Hyderabad
+1842,Customer_841,62.0,MALE,Books,320.7,14.6,3.8,2023-03-22,Chennai
+1843,Customer_842,42.0,MALE,Home & Kitchen,1807.56,34.2,2.6,06-05-2023,Hyderabad
+1844,Customer_843,50.0,MALE,Sports,2008.87,39.7,,02/10/2023,Ahmedabad
+1845,Customer_844,55.0,F,Electronics,4310.09,5.6,3.7,2023-10-10,Mumbai
+1846,Customer_845,58.0,Female,Books,1920.68,26.7,3.1,09-06-2023,Kolkata
+1847,Customer_846,25.0,M,Beauty,1047.71,5.1,3.6,27/05/2023,Kolkata
+1848,Customer_847,28.0,female,Books,3449.22,43.6,,2023-01-07,Hyderabad
+1849,Customer_848,39.0,female,Clothing,1754.27,25.4,,06-06-2023,Mumbai
+1850,Customer_849,41.0,Female,Sports,365.2,40.4,3.3,20/06/2023,Delhi
+1851,Customer_850,58.0,FEMALE,Electronics,1868.73,18.4,1.3,2023-03-10,Kolkata
+1852,Customer_851,34.0,MALE,Home & Kitchen,4972.34,6.3,2.8,04-04-2023,Ahmedabad
+1853,Customer_852,29.0,Male,Clothing,1209.4,2.1,4.0,29/12/2023,Bangalore
+1854,Customer_853,63.0,Female,Electronics,,14.1,4.2,2023-07-05,Chennai
+1855,Customer_854,49.0,Female,Beauty,509.73,12.2,3.0,06-19-2023,Mumbai
+1856,Customer_855,32.0,female,Electronics,528.44,28.0,4.6,23/07/2023,Kolkata
+1857,Customer_856,33.0,male,Books,1333.99,1.1,2.1,2023-02-11,Kolkata
+1858,Customer_857,,Male,Sports,2011.1,26.0,2.6,01-13-2023,Pune
+1859,Customer_858,45.0,female,Home & Kitchen,368.1,19.6,,03/06/2023,Delhi
+1859,Customer_859,37.0,F,Sports,5812.49,28.9,4.6,2023-10-01,Bangalore
+1861,Customer_860,50.0,Female,Books,3014.09,35.1,,10-25-2023,Bangalore
+1862,Customer_861,27.0,FEMALE,Home & Kitchen,,31.7,4.4,20/02/2023,Bangalore
+1863,Customer_862,57.0,male,Home & Kitchen,3725.63,49.2,,2023-07-31,
+1864,Customer_863,150.0,Male,Clothing,367.17,6.9,,05-24-2023,Mumbai
+1865,Customer_864,50.0,M,Home & Kitchen,1495.73,21.5,2.3,23/12/2023,
+1866,,,Male,Electronics,2189.01,21.2,1.7,2023-01-03,Hyderabad
+1867,Customer_866,50.0,Male,Sports,3728.13,20.9,2.0,09-11-2023,Pune
+1868,Customer_867,50.0,MALE,Beauty,3260.05,33.2,2.7,01/12/2023,Delhi
+1869,Customer_868,58.0,Female,Beauty,848.88,24.5,2.0,2023-09-13,Delhi
+1870,,30.0,Female,Sports,5856.38,25.9,,04-08-2023,Kolkata
+1871,Customer_870,47.0,M,Clothing,465.57,21.6,1.5,22/06/2023,Delhi
+1872,,50.0,M,Home & Kitchen,4361.02,49.6,2.2,2023-05-30,Mumbai
+1873,Customer_872,30.0,M,Books,7276.8,46.4,3.3,10-06-2023,
+1874,Customer_873,43.0,female,Electronics,589.97,15.4,2.8,28/02/2023,Mumbai
+1875,Customer_874,39.0,female,Clothing,2760.74,5.6,2.4,2023-04-23,Pune
+1876,Customer_875,56.0,Female,Home & Kitchen,282.24,42.0,,11-20-2023,
+1877,Customer_876,19.0,Female,Beauty,1239.81,49.9,,31/08/2023,Kolkata
+1878,Customer_877,55.0,M,Books,1652.51,14.6,4.0,2023-11-06,Mumbai
+1879,Customer_878,,female,Home & Kitchen,1938.08,17.9,2.3,02-26-2023,Pune
+1880,Customer_879,43.0,male,Clothing,5695.78,47.1,4.0,01/03/2023,Delhi
+1881,Customer_880,63.0,female,Books,,35.6,1.6,2023-11-25,Mumbai
+1882,Customer_881,32.0,Female,Books,1512.77,14.8,1.5,08-04-2023,Pune
+1883,Customer_882,51.0,female,Books,3518.04,29.1,2.4,21/08/2023,Ahmedabad
+1883,Customer_883,59.0,Female,Books,,47.2,4.2,2023-02-24,Bangalore
+1885,,61.0,M,Home & Kitchen,244.63,152.3,2.0,07-27-2023,Mumbai
+1886,Customer_885,57.0,MALE,Books,8293.54,37.1,,04/03/2023,Kolkata
+1887,Customer_886,28.0,M,Home & Kitchen,380.14,36.8,1.5,2023-07-03,Ahmedabad
+1888,Customer_887,20.0,M,Books,,8.9,4.4,11-07-2023,Ahmedabad
+1889,Customer_888,23.0,male,Books,,41.2,3.5,08/10/2023,Chennai
+1890,Customer_889,26.0,MALE,Clothing,483.54,13.8,2.0,2023-01-26,Mumbai
+1891,Customer_890,23.0,male,Home & Kitchen,1359.12,46.5,3.2,06-26-2023,Ahmedabad
+1892,Customer_891,26.0,Female,Beauty,2265.41,18.2,,04/03/2023,Mumbai
+1893,Customer_892,,Male,Home & Kitchen,1159.14,42.9,3.6,2023-03-14,Mumbai
+1894,Customer_893,48.0,F,Sports,312.22,13.3,1.9,12-01-2023,Pune
+1895,Customer_894,49.0,male,Beauty,2029.89,25.7,4.5,16/06/2023,Mumbai
+1896,Customer_895,58.0,Female,Clothing,4853.82,5.3,,2023-08-13,Chennai
+1897,Customer_896,,MALE,Home & Kitchen,1166.47,33.0,3.8,03-06-2023,Hyderabad
+1898,Customer_897,25.0,female,Clothing,687.54,41.8,1.1,10/03/2023,Mumbai
+1899,Customer_898,,MALE,Beauty,1368.86,35.9,2.5,2023-01-09,Bangalore
+1899,Customer_899,45.0,M,Clothing,299.14,26.2,2.4,08-24-2023,Chennai
+1901,Customer_900,37.0,M,Clothing,3635.02,2.3,3.2,17/07/2023,Hyderabad
+1902,Customer_901,64.0,M,Electronics,3701.32,46.7,1.3,2023-06-22,Pune
+1902,Customer_902,24.0,Female,Home & Kitchen,1973.47,35.3,4.2,10-09-2023,Mumbai
+1904,Customer_903,28.0,M,Clothing,1071.14,37.3,1.9,28/01/2023,Hyderabad
+1905,Customer_904,37.0,male,Electronics,3416.71,39.7,3.7,2023-10-23,Bangalore
+1906,Customer_905,33.0,female,Electronics,1817.96,37.4,4.2,05-14-2023,Chennai
+1907,Customer_906,21.0,M,Books,3696.62,22.1,3.2,27/01/2023,Chennai
+1908,Customer_907,23.0,Female,Books,2196.41,36.7,4.0,2023-02-07,Pune
+1909,Customer_908,39.0,female,Beauty,3268.71,31.3,3.6,07-15-2023,Pune
+1910,Customer_909,43.0,M,Home & Kitchen,2025.41,42.7,2.4,22/07/2023,Pune
+1911,Customer_910,20.0,Male,Books,1269.35,40.1,4.2,2023-03-26,Hyderabad
+1912,Customer_911,58.0,FEMALE,Beauty,6537.59,2.1,2.2,11-16-2023,Mumbai
+1913,Customer_912,59.0,M,Home & Kitchen,1757.91,18.9,3.3,30/01/2023,Delhi
+1914,Customer_913,31.0,F,Beauty,2058.19,1.7,4.0,2023-04-09,Ahmedabad
+1915,Customer_914,28.0,MALE,Electronics,698.17,5.1,2.5,07-09-2023,Chennai
+1916,Customer_915,35.0,male,Electronics,2165.13,30.1,2.2,12/01/2023,Delhi
+1917,Customer_916,29.0,female,Home & Kitchen,1895.43,43.7,2.8,2023-04-01,Kolkata
+1918,Customer_917,-5.0,male,Beauty,608.74,6.0,,01-30-2023,Chennai
+1919,Customer_918,29.0,Male,Beauty,322.87,22.6,4.7,01/08/2023,Ahmedabad
+1920,,30.0,Male,Books,,45.5,3.2,2023-02-07,Pune
+1921,Customer_920,42.0,F,Books,3085.24,40.7,3.6,12-07-2023,Ahmedabad
+1922,Customer_921,62.0,male,Home & Kitchen,1682.16,26.0,,01/03/2023,Mumbai
+1923,Customer_922,36.0,female,Sports,714.36,38.6,1.4,2023-10-21,Mumbai
+1924,Customer_923,63.0,Male,Books,2396.36,26.1,1.9,12-26-2023,Chennai
+1925,Customer_924,53.0,FEMALE,Clothing,366.99,7.9,3.8,23/05/2023,Hyderabad
+1926,Customer_925,62.0,Male,Books,1366.2,6.2,4.3,2023-06-29,Kolkata
+1927,Customer_926,,M,Sports,556.74,9.4,4.4,10-12-2023,Ahmedabad
+1928,Customer_927,46.0,F,Beauty,607.81,17.5,2.7,22/04/2023,Pune
+1929,Customer_928,49.0,MALE,Electronics,652.03,46.5,1.4,2023-08-18,Mumbai
+1930,Customer_929,61.0,Female,Electronics,1177.83,40.0,,01-21-2023,Kolkata
+1931,Customer_930,35.0,MALE,Beauty,305.01,21.6,1.9,25/05/2023,Kolkata
+1932,Customer_931,23.0,FEMALE,Electronics,1214.31,24.7,2.2,2023-05-26,Mumbai
+1933,Customer_932,35.0,MALE,Books,1633.68,13.3,4.1,11-12-2023,Bangalore
+1934,Customer_933,36.0,FEMALE,Electronics,1520.56,35.2,1.3,15/06/2023,Ahmedabad
+1935,Customer_934,39.0,Male,Sports,1165.07,40.1,4.3,2023-05-20,Kolkata
+1936,Customer_935,54.0,female,Sports,3854.52,11.9,2.7,07-22-2023,Mumbai
+1937,Customer_936,49.0,female,Books,514.07,2.1,3.4,01/09/2023,Bangalore
+1938,Customer_937,58.0,M,Beauty,1609.21,31.2,,2023-04-23,Mumbai
+1938,Customer_938,20.0,FEMALE,Clothing,328.1,28.1,2.3,07-20-2023,Mumbai
+1940,Customer_939,45.0,female,Books,347.63,20.1,1.4,10/11/2023,Kolkata
+1941,Customer_940,27.0,M,Electronics,1906.0,32.2,4.8,2023-09-16,Hyderabad
+1942,Customer_941,52.0,Male,Books,1869.51,27.5,4.2,09-12-2023,Hyderabad
+1943,Customer_942,46.0,Male,Sports,4408.02,12.5,,23/01/2023,Pune
+1944,Customer_943,32.0,MALE,Books,,19.9,1.9,2023-09-03,Ahmedabad
+1945,Customer_944,50.0,Male,Books,6627.33,21.4,4.7,12-05-2023,Mumbai
+1946,Customer_945,24.0,Male,Clothing,,44.0,6.6,07/11/2023,Ahmedabad
+1947,Customer_946,29.0,FEMALE,Sports,406.3,48.0,1.6,2023-11-14,Pune
+1947,Customer_947,47.0,Female,Home & Kitchen,290.13,44.7,,03-28-2023,Pune
+1949,Customer_948,-5.0,F,Home & Kitchen,609.81,36.0,4.8,07/08/2023,Pune
+1950,Customer_949,48.0,MALE,Sports,1758.59,29.2,1.0,2023-12-22,Pune
+1951,Customer_950,41.0,MALE,Home & Kitchen,2274.5,34.5,2.0,01-27-2023,Chennai
+1952,Customer_951,37.0,F,Electronics,293.31,47.0,4.8,17/10/2023,Kolkata
+1953,Customer_952,54.0,Female,Home & Kitchen,6036.46,12.5,1.7,2023-10-16,Kolkata
+1954,Customer_953,,Male,Electronics,3892.41,26.8,1.5,12-14-2023,Chennai
+1955,Customer_954,,female,Sports,99999.0,34.5,3.3,11/08/2023,Mumbai
+1956,Customer_955,61.0,M,Home & Kitchen,360.66,34.0,4.4,2023-12-18,Chennai
+1957,,37.0,MALE,Home & Kitchen,,12.6,2.9,06-27-2023,Mumbai
+1958,Customer_957,41.0,F,Beauty,471.51,29.3,5.0,28/05/2023,
+1959,Customer_958,49.0,male,Electronics,463.14,39.8,3.7,2023-08-15,Kolkata
+1960,Customer_959,58.0,M,Electronics,1661.95,23.8,1.3,12-17-2023,Delhi
+1961,Customer_960,53.0,male,Books,764.32,39.7,5.0,05/07/2023,Bangalore
+1962,Customer_961,,male,Clothing,1086.77,18.0,2.6,2023-10-21,
+1963,Customer_962,53.0,FEMALE,Home & Kitchen,,46.9,2.1,02-10-2023,Chennai
+1964,Customer_963,,MALE,Beauty,2506.02,26.7,,10/07/2023,Chennai
+1965,Customer_964,32.0,Male,Clothing,6151.1,29.8,2.2,2023-03-20,
+1966,Customer_965,51.0,FEMALE,Beauty,507.6,1.6,,07-24-2023,Chennai
+1967,Customer_966,53.0,male,Clothing,1162.99,8.5,1.0,05/10/2023,Mumbai
+1968,Customer_967,23.0,Male,Home & Kitchen,1818.16,31.6,2.8,2023-09-29,Mumbai
+1969,,56.0,Female,Beauty,359.73,21.0,4.3,02-01-2023,Delhi
+1970,Customer_969,59.0,female,Electronics,208.39,25.4,3.3,22/05/2023,Delhi
+1971,Customer_970,,male,Books,2419.96,3.1,5.0,2023-09-08,Kolkata
+1972,Customer_971,20.0,MALE,Beauty,2253.44,41.7,2.1,10-21-2023,Delhi
+1973,Customer_972,62.0,female,Sports,1257.94,39.2,,08/04/2023,Mumbai
+1973,Customer_973,35.0,Male,Home & Kitchen,1545.29,9.3,1.6,2023-05-16,Ahmedabad
+1975,Customer_974,57.0,male,Home & Kitchen,1273.8,31.7,1.7,10-04-2023,Pune
+1976,Customer_975,38.0,M,Sports,248.6,40.9,2.1,08/11/2023,Pune
+1977,Customer_976,,FEMALE,Clothing,1017.05,32.0,,2023-10-29,Delhi
+1978,Customer_977,,MALE,Books,,15.5,,02-12-2023,Delhi
+1979,Customer_978,52.0,Female,Clothing,407.22,32.8,4.9,30/04/2023,Mumbai
+1980,Customer_979,43.0,F,Sports,6480.15,10.5,,2023-08-08,Hyderabad
+1981,Customer_980,25.0,Female,Sports,2029.38,15.9,4.5,02-15-2023,Kolkata
+1982,Customer_981,53.0,FEMALE,Books,2808.74,12.0,2.3,24/08/2023,Chennai
+1983,Customer_982,47.0,male,Sports,99999.0,27.8,1.5,2023-02-17,Kolkata
+1984,Customer_983,40.0,FEMALE,Sports,1198.94,5.4,,07-17-2023,Bangalore
+1985,Customer_984,59.0,MALE,Beauty,740.8,46.7,3.5,25/03/2023,Pune
+1986,Customer_985,61.0,Female,Books,403.99,16.7,1.7,2023-01-31,Ahmedabad
+1986,Customer_986,31.0,F,Home & Kitchen,594.54,10.9,2.7,06-10-2023,
+1988,Customer_987,31.0,M,Clothing,3394.17,24.8,2.1,12/03/2023,Mumbai
+1989,Customer_988,19.0,female,Home & Kitchen,,13.8,3.9,2023-01-08,Kolkata
+1990,,54.0,FEMALE,Home & Kitchen,1783.41,26.7,2.8,02-21-2023,Ahmedabad
+1991,Customer_990,22.0,M,Beauty,1489.06,17.4,5.0,14/02/2023,Mumbai
+1992,Customer_991,55.0,Female,Clothing,5313.26,6.6,1.2,2023-10-20,Bangalore
+1993,Customer_992,,F,Home & Kitchen,351.03,13.3,2.4,10-27-2023,Ahmedabad
+1994,Customer_993,58.0,female,Books,858.68,21.9,2.9,07/02/2023,Kolkata
+1995,Customer_994,64.0,MALE,Clothing,,1.5,3.0,2023-12-21,
+1996,Customer_995,31.0,F,Electronics,3250.43,38.5,2.3,08-19-2023,Bangalore
+1997,Customer_996,56.0,M,Beauty,,31.1,3.9,19/09/2023,Delhi
+1998,Customer_997,42.0,Male,Home & Kitchen,750.64,30.1,4.5,2023-03-09,Kolkata
+1999,Customer_998,37.0,Male,Sports,4347.83,27.3,4.8,06-28-2023,Bangalore
+2000,Customer_999,19.0,female,Clothing,3751.25,29.5,4.2,23/12/2023,
